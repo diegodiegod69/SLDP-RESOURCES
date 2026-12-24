@@ -1,0 +1,281 @@
+{
+  "AssetName": "content/character/kit/kit_0/real_sociedad_san_sebastian_457/fourth_4_0/hotspots_457_4_0",
+  "HotspotFormatVersion": 1,
+  "Hotspots": [
+    {
+      "Name": "team",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.539457,
+        "Y": 0.59147,
+        "Z": 0.598532,
+        "W": 0.639888
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "numberback",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.590388,
+        "Y": 0.350494,
+        "Z": 0.41024,
+        "W": 0.209789
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "numberfront",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.460067,
+        "Y": 0.694287,
+        "Z": 0.54,
+        "W": 0.760253
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "name",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.615621,
+        "Y": 0.418447,
+        "Z": 0.384379,
+        "W": 0.382467
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "namearccenter",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.5,
+        "Y": 0.266113,
+        "Z": 0.5,
+        "W": 0.266113
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "namearctangent",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.5,
+        "Y": 0.432129,
+        "Z": 0.5,
+        "W": 0.432129
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "armband",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.365,
+        "Y": 0.953,
+        "Z": 0.635,
+        "W": 0.998
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "brand",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.415372,
+        "Y": 0.601042,
+        "Z": 0.450228,
+        "W": 0.632267
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "weave_tiles",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 120,
+        "Y": 65.4164,
+        "Z": 60.64382,
+        "W": 60
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "effectParams",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 1,
+        "W": 1
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "decalEffectParams",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 0
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "team",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0.358414,
+        "Y": 0.815199,
+        "Z": 0.424348,
+        "W": 0.917155
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "number",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0.342059,
+        "Y": 0.689022,
+        "Z": 0.444681,
+        "W": 0.813662
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "brand",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0.623004,
+        "Y": 0.856195,
+        "Z": 0.656486,
+        "W": 0.918584
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "weave_tiles",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 78,
+        "Y": 60,
+        "Z": 120,
+        "W": 35
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "effectParams",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 1,
+        "W": 1
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "decalEffectParams",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 0
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "brand",
+      "Group": "socks",
+      "Bounds": {
+        "X": 0.179223,
+        "Y": 0.680532,
+        "Z": 0.2003,
+        "W": 0.75026
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "weave_tiles",
+      "Group": "socks",
+      "Bounds": {
+        "X": 20,
+        "Y": 16.20405,
+        "Z": 12.003001,
+        "W": 30
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "effectParams",
+      "Group": "socks",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 1,
+        "W": 1
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "LeftSleeveLong",
+      "Group": "competition",
+      "Bounds": {
+        "X": -1,
+        "Y": -1,
+        "Z": -1,
+        "W": -1
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "LeftSleeveShort",
+      "Group": "competition",
+      "Bounds": {
+        "X": -1,
+        "Y": -1,
+        "Z": -1,
+        "W": -1
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "RightSleeveLong",
+      "Group": "competition",
+      "Bounds": {
+        "X": 0.270027,
+        "Y": 0.448057,
+        "Z": 0.326027,
+        "W": 0.537343
+      },
+      "Rotation": -90
+    },
+    {
+      "Name": "RightSleeveShort",
+      "Group": "competition",
+      "Bounds": {
+        "X": 0.270027,
+        "Y": 0.125303,
+        "Z": 0.326027,
+        "W": 0.214589
+      },
+      "Rotation": -90
+    },
+    {
+      "Name": "Center",
+      "Group": "competition",
+      "Bounds": {
+        "X": -1,
+        "Y": -1,
+        "Z": -1,
+        "W": -1
+      },
+      "Rotation": -90
+    }
+  ]
+}

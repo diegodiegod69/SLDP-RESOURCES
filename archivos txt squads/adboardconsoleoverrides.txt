@@ -1,0 +1,13 @@
+replacementimageid	id	replacementid	console	adsponserid	tablename	tablekey	dynamicimageid
+0	0	111	sony	271	competitionsponsorlinks	3010	0
+0	1	111	sony	271	competitionsponsorlinks	3011	0
+0	2	111	sony	271	competitionsponsorlinks	3020	0
+0	3	111	sony	271	competitionsponsorlinks	3021	0
+0	4	111	sony	271	competitionsponsorlinks	3030	0
+0	5	111	sony	271	competitionsponsorlinks	3031	0
+0	6	111	pc	271	competitionsponsorlinks	3010	0
+0	7	111	pc	271	competitionsponsorlinks	3011	0
+0	8	111	pc	271	competitionsponsorlinks	3020	0
+0	9	111	pc	271	competitionsponsorlinks	3021	0
+0	10	111	pc	271	competitionsponsorlinks	3030	0
+0	11	111	pc	271	competitionsponsorlinks	3031	0

@@ -1,0 +1,6 @@
+overlaybgcolour3r	tournamentballid	overlaytextcolour3r	leaguetype	overlaytextcolour1g	numteams	overlaytextcolour3b	overlaybgcolour1g	championcupslotallotment	trophyid	teamadvancingpergroup	leagueid	overlaybgcolour3b	finalstadiumid	overlaytextcolour2b	fixturevsgroup	overlaybgcolour1r	teampergroup	overlaybgcolour2b	finalmatchlegs	overlaytextcolour1r	overlaytextcolour3g	overlaytextcolour1b	overlaybgcolour3g	overlaybgcolour1b	overlaybgcolour2r	overlaytextcolour2g	eurocupslotallotment	overlaytextcolour2r	overlaybgcolour2g	fixturevseachteam	subonbench	leaguedescription
+0	0	0	0	0	0	0	0	0	-1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	
+0	0	0	0	0	0	0	0	0	-1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	
+0	0	0	0	0	0	0	0	0	-1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	
+0	0	0	0	0	0	0	0	0	-1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	
+0	0	0	0	0	0	0	0	0	-1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	

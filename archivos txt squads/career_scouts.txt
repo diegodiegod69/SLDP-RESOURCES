@@ -1,0 +1,1 @@
+regionid	state	knowledge	firstname	lastname	nationality	scoutid	experience

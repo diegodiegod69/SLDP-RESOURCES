@@ -1,0 +1,1 @@
+goalnews	playertype	nationalteamid	leagueseasonmessagesent	firstname	sponsorid	leagueid	clubteamid	wage	iswomeninternationalcompetition	commonname	primarycompobjid	surname	iswomencompetition	agentname	nationalityid	seasoncount	usertype	userid

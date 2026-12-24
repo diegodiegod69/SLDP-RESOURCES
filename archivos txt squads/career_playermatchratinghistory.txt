@@ -1,0 +1,1 @@
+position	date	artificialkey	rating	minsplayed	playerid

@@ -1,0 +1,101 @@
+id	colorvalue2	colorvalue1	name	type
+0			Default	0
+1	DCDCDC	DCDCDC	White	1
+2	BE0E0E	BE0E0E	Red	1
+3	007236	007236	Green	1
+4	2626CC	2626CC	Blue	1
+5	80B8E3	80B8E3	Cyan	1
+6	B7016D	B7016D	Magenta	1
+7	FFDE00	FFDE00	Yellow	1
+8	E56D03	E56D03	Orange	1
+9	520B84	520B84	Purple	1
+10	1D1D1D	1D1D1D	Black	1
+11	5D6066	5D6066	Gray	1
+12	be0e0e	2626cc	Blue & Red	2
+13	ffde00	2626cc	Blue & Yellow	2
+14	e56d03	2626cc	Blue & Orange	2
+15	02933e	2626cc	Blue & Green	2
+16	520b84	2626cc	Blue & Purple	2
+17	b7016d	2626cc	Blue & Magenta	2
+18	1d1d1d	2626cc	Blue & Black	2
+19	dcdcdc	2626cc	Blue & White	2
+20	ffde00	be0e0e	Red & Yellow	2
+21	2626cc	be0e0e	Red & Blue	2
+22	e56d03	be0e0e	Red & Orange	2
+23	007236	be0e0e	Red & Green	2
+24	62026e	be0e0e	Red & Purple	2
+25	f17693	be0e0e	Red & Pink	2
+26	1d1d1d	be0e0e	Red & Black	2
+27	dcdcdc	be0e0e	Red & White	2
+28	be0e0e	ffde00	Yellow & Red	2
+29	2626cc	ffde00	Yellow & Blue	2
+30	e56d03	ffde00	Yellow & Orange	2
+31	007236	ffde00	Yellow & Green	2
+32	520b84	ffde00	Yellow & Purple	2
+33	b7016d	ffde00	Yellow & Magenta	2
+34	1d1d1d	ffde00	Yellow & Black	2
+35	dcdcdc	ffde00	Yellow & White	2
+36	be0e0e	e56d03	Orange & Red	2
+37	ffde00	e56d03	Orange & Yellow	2
+38	2626cc	e56d03	Orange & Blue	2
+39	007236	e56d03	Orange & Green	2
+40	520b84	e56d03	Orange & Purple	2
+41	fcc0b4	e56d03	Orange & Peach	2
+42	1d1d1d	e56d03	Orange & Black	2
+43	dcdcdc	e56d03	Orange & White	2
+44	be0e0e	007236	Green & Red	2
+45	ffde00	007236	Green & Yellow	2
+46	2626cc	007236	Green & Blue	2
+47	e56d03	007236	Green & Orange	2
+48	520b84	007236	Green & Purple	2
+49	dc3297	007236	Green & Magenta	2
+50	1d1d1d	007236	Green & Black	2
+51	dcdcdc	007236	Green & White	2
+52	be0e43	520b84	Purple & Red	2
+53	ffde00	520b84	Purple & Yellow	2
+54	2626cc	520b84	Purple & Blue	2
+55	e56d03	520b84	Purple & Orange	2
+56	007236	520b84	Purple & Green	2
+57	b7016d	520b84	Purple & Magenta	2
+58	1d1d1d	520b84	Purple & Black	2
+59	dcdcdc	520b84	Purple & White	2
+60	b7002b	f17693	Pink & Red	2
+61	ffde00	b7016d	Magenta & Yellow	2
+62	2626cc	b7016d	Magenta & Blue	2
+63	e56d03	fcc0b4	Peach & Orange	2
+64	02ad87	dc3297	Magenta & Green	2
+65	520b84	b7016d	Magenta & Purple	2
+66	1d1d1d	b7016d	Magenta & Black	2
+67	dcdcdc	b7016d	Magenta & White	2
+68	be0e0e	1d1d1d	Black & Red	2
+69	ffde00	1d1d1d	Black & Yellow	2
+70	2626cc	1d1d1d	Black & Blue	2
+71	e56d03	1d1d1d	Black & Orange	2
+72	007236	1d1d1d	Black & Green	2
+73	520b84	1d1d1d	Black & Purple	2
+74	b7016d	1d1d1d	Black & Magenta	2
+75	dcdcdc	1d1d1d	Black & White	2
+76	be0e0e	dcdcdc	White & Red	2
+77	ffde00	dcdcdc	White & Yellow	2
+78	2626cc	dcdcdc	White & Blue	2
+79	e56d03	dcdcdc	White & Orange	2
+80	007236	dcdcdc	White & Green	2
+81	520b84	dcdcdc	White & Purple	2
+82	b7016d	dcdcdc	White & Magenta	2
+83	1d1d1d	dcdcdc	White & Black	2
+84	5C0000	5C0000	Garnet	1
+85	148F8C	148F8C	Flat Teal	1
+86	FF7965	FF7965	Coral	1
+87	0DD223	0DD223	Kelly	1
+88	162554	162554	Navy Blue	1
+89	6df1f9	6df1f9	Sky Blue	1
+90	f6a8c2	f6a8c2	Bubble Gum	1
+91	FCAC01	FCAC01	Fire	1
+92	7C0037	7C0037	Claret	1
+93	C124E2	C124E2	Violet	1
+94	CDF222	CDF222	Lime	1
+95	884FDF	884FDF	Grape	1
+96	D0E181	D0E181	Pistachio	1
+97	1589FF	1589FF	True Blue	1
+98	FF93FF	FF93FF	Pink	1
+99	B89B4E	B89B4E	Gold	1

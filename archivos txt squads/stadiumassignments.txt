@@ -1,0 +1,372 @@
+stadiumcustomname	teamid
+The Hawthorns	109
+Spotify Camp Nou	241
+ABANCA-Riazor	242
+La Romareda	244
+Heliodoro	260
+El Sardinero	456
+El Molinón - Enrique Castro Quini	459
+La Rosaleda	573
+Carlos Belmonte	1854
+Nuevo Arcángel	1867
+Alfonso Murube	1894
+El Toralin	2023
+El Plantío	10846
+Reino de León	15012
+Cartagonova	100851
+Castalia	100852
+Anduva	110069
+A Malata	110242
+Carlos Tartiere	110827
+Anxo Carro	110831
+Urritxe	113356
+Estadi Nacional d'Andorra	114554
+Stadio Olimpico di Roma	115841
+Gewiss Stadium	115845
+Pepico Amat	131110
+Giuseppe Meazza	131681
+Giuseppe Meazza	131682
+Los Pajaritos	135000
+Stadium Gal	135001
+Las LLanas	135002
+Colombino	135003
+La Constitucion	135004
+La Albuera	135005
+El Palmar	135006
+El Collao	135007
+Pasaron	135008
+Romano Jose	135009
+Lasesarre	135010
+Reina Sofia	135011
+Gobela	135012
+Ruta de Plata	135013
+Condomina	135014
+El Pozuelo	135015
+Nou Estadi	135016
+Municipal	135017
+Rico Pérez	135018
+Santo Domingo	135019
+El Mauli	135020
+Nuevo Mirador	135021
+Pinilla	135022
+Can Misses	135024
+Nou Sardenya	135025
+Creu Alta	135026
+Pedro Escartin	135027
+Espinedo	135028
+Príncipe Felipe	135029
+El Prado	135030
+Fernando Torres	135031
+Dama de Noche	135032
+O Couto	135033
+Roman Suarez	135034
+Helmántico	135053
+Nuevo Vivero	135054
+Verónica Boquete	135055
+A Lomba	135056
+La Eragudina	135057
+Municipal de Chapín	135058
+Luis Ramos	135059
+Salto del Caballo	135060
+Linarejos	135061
+La Victoria	135062
+Estadi Municipal	135063
+Adolfo Suárez	135064
+El Rubial	135065
+Narcís Sala	135066
+Camp d'Esports	135067
+Las Gaunas	135068
+Estadio Municipal	135069
+Nou Camp	135070
+El Malecón	135071
+O Couto	135072
+Estadio Municipal	135073
+Estadio Municipal	135074
+Can Rosés	135075
+Vicente Sanz	135076
+Francisco de la Hera	135077
+Óliver Torres	135078
+La Isla	135079
+Municipal	135080
+Municipal	135081
+Manuel Calzado	135082
+Ciudad Deportiva	135083
+Julian Garcia	135084
+Las Lanchas	135085
+Pepe Quimarán	135086
+Álvarez Rabanal	135087
+Miramar	135088
+Las Tolvas	135089
+Nuevo Ganzábal	135090
+Las Callejas	135091
+Hermanos Antuña	135092
+Nuevo Nalón	135093
+Muro de Zaro	135094
+Covadonga	135095
+El Reguerón	135096
+San Pedro	135097
+La Condomina	135098
+Angel Celdran	135099
+Artés Carrasco	135100
+Ángel Sornichero	135102
+El Morao	135103
+José Barnés	135104
+Municipal de Mula	135105
+La Espiguera	135107
+Álvarez Claro	135108
+La Espiguera	135109
+José Martinez	135111
+José Martinez	135112
+Municipal	135113
+La Fuensanta	135114
+San Marcos	135115
+Paquito Giménez	135116
+Ciudad de Puertollano	135117
+Rey Juan Carlos I	135118
+Virgen de la Caridad	135119
+Municipal	135120
+San Francisco	135121
+Municipal de Lebrija	135122
+Manuel Polinario	135123
+Chapin	135124
+Francisco Muñoz Pérez	135125
+Nuevo San Ignacio	135126
+Los Angeles	135127
+Bazán Campo	135128
+Campo Municipal	135129
+Ciudad de Martos	135130
+La Juventud	135131
+Miguél Roman	135132
+Alcalá Nuevo Estadi	135133
+Ciudad de Lepe	135134
+Guadalquivir Estadio	135135
+Pedro S. Garrido	135136
+Luis Suñer Picó	135137
+CD Antonio Solana	135138
+Los Arcos	135139
+San Gregorio	135140
+Mundial 82	135141
+Antonio Escuriet	135142
+El Palleter	135143
+Municipal de Garganes	135144
+Nou Camp	135145
+Beltrán Báguena	135146
+José Mangriñán	135147
+Antonio Solana	135148
+Nou Camp	135149
+Balear	135150
+Sánchez y Vivancos	135151
+Sa Plana	135152
+Ses Forques	135153
+Sant Antoni	135154
+Santa Eulària	135155
+Municipal Esporles	135156
+San Bartolomé	135157
+Kiko Serra	135158
+Nou Camp	135159
+Es Torrentó	135160
+El Soto	135161
+Matapiñonera	135162
+Cerro del Espino	135163
+El Val	135164
+Mariano González	135165
+Román Valero	135166
+García de la Mata	135167
+CDF RVM	135168
+Antonio Sanfiz	135169
+Dehesa de Navalcarbón	135170
+La Mina	135171
+Los Prados	135172
+Camp d´Esports	135173
+Municipal de Olot	135174
+Olímpic de Terrassa	135175
+Municipal de Badalona	135176
+Feixa Llarga	135177
+La Verneda	135178
+Vilatenim	135179
+Municipal de Pomar	135180
+Municipal de Cuarte	135181
+Santa Ana	135182
+El Carmen	135183
+Municipal de Ejea	135184
+Municipal de Barbastro	135185
+José Guzmán	135186
+San Íñigo	135187
+Tenerías	135188
+Juan Antonio Endeiza	135189
+La Estacada	135190
+Piedrabuena	135191
+Santa Ana	135192
+Nuevo Las Gaunas	135193
+La Salera	135194
+La Molineta	135195
+La Planilla	135196
+La Isla	135197
+El Rozo	135198
+San Miguel	135199
+San Bartolomé	135200
+Municipal de Varea	135201
+Los Llanos	135202
+Artunduaga	135203
+Asti	135204
+Loinaz	135205
+Urbieta	135206
+Sarriena	135207
+Fanderia	135208
+Olaranbe	135209
+Garmendipe	135210
+Rezola	135211
+Aita Mari	135212
+Vallegón	135213
+Eusebio Arce	135214
+San Lorenzo	135215
+Sarón 2	135216
+La Caseta	135217
+Santa Ana	135218
+El Pilar	135219
+Juan María Parés Serra	135220
+Municipal de Bezana	135221
+El Castañal	135222
+El Castañar	135223
+San Francisco	135224
+Merkatondoa	135225
+Sotoburu	135226
+Ciudad de Tudela	135227
+Valle de Aranguren	135228
+Beitikuntzea	135229
+Nuevo San Miguel	135230
+Sarriguren	135231
+Areta	135232
+San Francisco	135233
+ID Ansoáin	135234
+Giltxaurdi	135235
+Municipal de Burgans	135236
+El Vao	135237
+As Eiroas	135238
+A Ribela	135239
+A Pinguela	135240
+Baltasar Pujales	135241
+A Magdalena	135242
+Ponte dos Brozos	135243
+Barreiro	135244
+Calabagueiros	135245
+Jesús García Calvo	135246
+Municipal de El Paso	135254
+Municipal de Yaiza	135255
+Pablo Hernández Morales	135256
+Municipal de San Sebastián	135257
+Maspalomas	135258
+Juan Guedes	135259
+Silvestre Carrillo	135260
+Juan Padrón Morales	135261
+CD de Lanzarote	135262
+Pedro Espinosa De León	135263
+San Jorge	135264
+Nuevo La Balastera	135265
+Nuevo La Balastera	135266
+Alfonso San Casto	135267
+El Montecillo	135268
+Pistas del Helmántico	135269
+Finca Canterac	135270
+Las Salinas	135271
+Santa Catalina	135272
+Guillermo Amor	135273
+Escribano Castilla	135274
+Municipal de Pradejón	135275
+Álvaro Rodríguez López	135276
+Los Pozos	135277
+Matías Prats	135278
+La Arboleja	135279
+Santa Cruz	135280
+Municipal de Mollerussa	135281
+Municipal de Formentera	135282
+San Carlos	135283
+Camilo Cano	135284
+Ramón Asensi Juan	135285
+La Hoya	135286
+Los Cipreses	135287
+Antonio Almendro	135288
+Ciudad de Lucena	135289
+Manuel Ruiz	135290
+CD Ébora Formación	135291
+La Llanera	135292
+Stade Louis II	69
+Stade de la Meinau	76
+Celtic Park	78
+Tynecastle Park	80
+Easter Road	81
+Ibrox Stadium	86
+Red Bull Arena	191
+UPC-Arena	209
+Stadion Maksimir	211
+Constant Vanden Stock	229
+Bosuilstadion	230
+Jan Breydelstadion	231
+José Alvalade	237
+Stadion Feijenoord	246
+Red Bull Arena	252
+Generali Arena	256
+Poljud	263
+Eden Aréna	266
+Stadion Letná	267
+Brøndby Stadium	269
+JYSK Park	270
+Ceres Park	271
+Agia Sofía	278
+Georgios Karaiskakis	280
+Lerkendal Stadion	298
+Viking Stadion	300
+Stadion Widzewa Łódź	301
+Tallaght Stadium	306
+Estadio Ion Oblemenco	308
+Eleda Stadion	320
+Stade de Genève	324
+Nef Stadyumu	325
+Şükrü Saracoğlu Stadium	326
+Vodafone Stadium	327
+Tumba	393
+Medical Park Stadyumu	436
+Cegeka Arena	673
+Yeni Samsun	748
+Parken Stadion	819
+INEA stadion	873
+St. Jakob-Park	896
+Stadion Wankdorf	900
+Aspmyra Stadion	918
+Brann Stadion	919
+MCH Arena	1516
+Stadio Giuseppe Sinigaglia	1745
+Farum Park	1788
+Miejskim Legii Warszawa	1871
+Groupama Arena	1874
+Olympiako Stadio Athinas	1884
+Municipal de Braga	1896
+Stadion Galgenwaard	1903
+AFAS Stadion	1906
+De Grolsch Veste	1908
+Stade Joseph Mariën	2014
+Stadion Hartberg	2017
+AIL Arena	10032
+GSP Stadium	100135
+Sonera Stadium	100325
+Arena Natională	100761
+Valeriy Lobanovskyi 	101047
+Clinčeni	110075
+Stadio Artemio Franchi	110374
+Doosan Arena	110468
+Arena Lublin	111097
+Finnvedsvallen	112126
+Estádio Municipal 22 de Junho	112809
+Azersun Arena	113888
+Częstochowa	114326
+KFUM Arena	131491
+Rodrigo Vizoso	135293
+Municipal de Pastoriza	135294
+Amancio Amaro	135295
+A Porta Santa	135296
+Sergio Asenjo 2	135297
+Valdebernardo	135298
+El Bercial	135299
+Polideportivo Alberto García	135301
+García Hermanos	135303
+Vista Alegre	135304

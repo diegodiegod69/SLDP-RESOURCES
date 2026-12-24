@@ -1,0 +1,15 @@
+mascotid	height	jerseynumber	gender	index	kittype	jerseynamevisible	jerseyname	outfitid	kityear
+4001	181	10	0	0	0	1	Eagle	1020	0
+4002	181	10	0	0	0	1	Bee	1021	0
+4003	181	10	0	0	0	1	Rat	1022	0
+4004	181	10	0	0	0	1	Dragon	1024	0
+4005	181	10	0	0	0	1	Goat	1025	0
+4006	181	10	0	0	0	1	Cat	1023	0
+4007	181	10	0	0	0	1	Lion	1026	0
+4008	181	10	1	0	0	1	Dog	1033	0
+4009	181	10	0	0	0	1	Bear	1027	0
+4010	181	10	0	0	0	1	Tiger	1028	0
+4011	181	10	0	0	0	1	Horse	1029	0
+4012	181	10	1	0	0	1	Fox	1030	0
+4013	181	10	0	0	0	1	Alien	1031	0
+4014	181	10	0	0	0	1	Parrot	1032	0

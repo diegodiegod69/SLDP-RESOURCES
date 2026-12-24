@@ -1,0 +1,1 @@
+curroverall	playerid	lastoverall

@@ -1,0 +1,2 @@
+currency	matchdifficulty	intlformation3	intlformation4	playasaiteam	intlformation2	bonuspercentage	boardfinancialstrictness	usedsquad	clubformation1	stadiumid	intlformation5	clubformation5	clubformation2	halflength	refereestrictnesscareer	intlformation1	managerprefid	wagebudget	boardaidifficulty	clubformation4	clubformation3	startofseasontransferbudget	transferbudget	startofseasonwagebudget	skipfirsttransfer	startofseasonplayerwages
+0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0

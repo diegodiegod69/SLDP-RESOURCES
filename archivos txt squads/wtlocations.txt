@@ -1,0 +1,21 @@
+regionid	localy	globalx	id	globaly	localx	name
+1	282	472	1	428	885	Warehouse
+1	226	508	2	418	990	ParkingLot
+5	541	1701	3	480	660	Tokyo
+3	381	960	4	365	776	Amsterdam
+2	481	662	5	816	671	Rio De Janeiro
+1	349	504	6	447	993	New York
+2	619	594	7	881	503	Buenes Aires
+1	577	465	8	537	860	Miami
+1	465	229	9	472	220	Los Angeles
+1	720	354	10	558	464	Mexico City
+3	296	920	11	375	656	London
+3	669	927	12	442	673	Barcelona
+3	495	944	13	392	734	Paris
+4	904	1026	14	878	777	Capetown
+4	235	942	15	646	496	Lagos
+3	408	996	16	374	910	Berlin
+3	656	998	17	440	953	Rome
+7	1	1	18	1	1	Seasons
+6	1	1	19	1	1	Story
+8	1	1	20	1	1	WorldTour

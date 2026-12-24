@@ -1,0 +1,1 @@
+isperformancebonusachieved	contract_status	performancebonuscount	playerrole	wage	performancebonusvalue	performancebonustype	teamid	last_status_change_date	contract_date	duration_months	playerid	loan_wage_split	performancebonuscountachieved	signon_bonus

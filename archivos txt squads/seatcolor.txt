@@ -1,0 +1,29 @@
+colorvalue	id	name
+	0	Default
+FFFFFF	1	White
+BE0E0E	2	Red
+007236	3	Green
+2626CC	4	Blue
+80B8E3	5	Cyan
+EF3BA6	6	Magenta
+FFDE00	7	Yellow
+E56D03	8	Orange
+9971EF	9	Purple
+1D1D1D	10	Black
+B7B7B7	11	Gray
+5C0000	12	Garnet
+148F8C	13	Flat Teal
+FF7965	14	Coral
+0DD223	15	Kelly
+162554	16	Navy Blue
+6df1f9	17	Sky Blue
+f6a8c2	18	Bubble Gum
+FCAC01	19	Fire
+7C0037	20	Claret
+C124E2	21	Violet
+CDF222	22	Lime
+884FDF	23	Grape
+D0E181	24	Pistachio
+1589FF	25	True Blue
+FF93FF	26	Pink
+B89B4E	27	Gold

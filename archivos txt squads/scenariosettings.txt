@@ -1,0 +1,1 @@
+playerinpossesion	awaypossesion	endhalf	ballpositiony	homescore	balllocation	scenarioid	awayscore	injurytime	inputdelay	ballpositionx	homepossesion	starthalf	teaminpossesion	startminute	hasplaysettings

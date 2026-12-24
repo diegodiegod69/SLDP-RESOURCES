@@ -1,0 +1,5 @@
+year	teamid	sockstylecode	playerid	kittype
+0	243	7	252371	0
+0	243	7	252371	1
+0	243	7	252371	3
+0	243	7	252371	4

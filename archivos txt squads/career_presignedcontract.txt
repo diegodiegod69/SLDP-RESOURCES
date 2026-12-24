@@ -1,0 +1,1 @@
+iscomingthisseason	offerteamid	future_fee	performancebonuscount	wage_split	offeredfee	offeredwage	performancebonusvalue	performancebonustype	completedate	isloanbuy	signonbonus	teamid	offeredcontracttype	isexchangedplayer	releaseclause	isdirectapproach	signeddate	playerid	squadrole	secondaryplayerid	isreleaseclausepaid

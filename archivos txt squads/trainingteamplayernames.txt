@@ -1,0 +1,34 @@
+nameid	commentaryid	name
+1	900000	
+2	900000	Ahman
+3	900000	Annyong
+4	900000	Antonino
+5	928671	Arnold
+6	900000	Aufstranzoffer
+7	900000	Bernhardy
+8	900000	Blissfell
+9	900000	Da Souza Oliveira
+10	900000	Darren
+11	900000	Di Angelotti
+12	900000	Edison
+13	900000	Fabrice
+14	900000	Francesco
+15	900000	Francois
+16	900000	GianFrancesco
+17	900000	Gigou
+18	900000	Gino
+19	900000	Gërd
+20	900000	Hanz
+21	900000	Hoffenschnitz
+22	900000	Hugo
+23	900000	Jean-Michel
+24	900000	Juan
+25	900000	Lepatin
+26	900000	Mahafshar
+27	900000	Muckarelli
+28	900000	Potti
+29	900587	Quan
+30	900000	Quoalabee
+31	900575	Roux
+32	900000	Salvatore
+33	927036	Sánchez

@@ -1,0 +1,1 @@
+receiveddate	season	count	artificialkey	teamid	typeid

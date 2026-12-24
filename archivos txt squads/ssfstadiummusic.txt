@@ -1,0 +1,1 @@
+disabledsongs	keymatchsongs	firsttimeunlockedsongs	stadiumid

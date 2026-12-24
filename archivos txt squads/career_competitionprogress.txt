@@ -1,0 +1,1 @@
+cup_objective_result	stageid	season	compobjid	compshortname	artificialkey	teamid	hasteamwon

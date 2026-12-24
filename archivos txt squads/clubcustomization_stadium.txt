@@ -1,0 +1,4 @@
+tier	itemid	stadiumid	reprequirement
+1	10001	483	1
+2	10002	484	4
+3	10003	485	7

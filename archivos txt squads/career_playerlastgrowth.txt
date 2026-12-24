@@ -1,0 +1,1 @@
+growthdate	injurydate	initialcurveoffset	playerid	injuryduration

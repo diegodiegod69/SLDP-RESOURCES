@@ -1,0 +1,1 @@
+competitionid	teamid	leftbadgeid	teamname

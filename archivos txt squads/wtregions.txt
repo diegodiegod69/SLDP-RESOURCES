@@ -1,0 +1,9 @@
+globalx	id	globaly	ishub	name
+374	1	340	0	North America 
+590	2	701	0	South America
+1072	3	362	0	Europe
+1054	4	631	0	Africa
+1637	5	402	0	Asia
+94	6	602	1	Story
+94	7	652	1	Competitive
+94	8	702	1	WorldTour

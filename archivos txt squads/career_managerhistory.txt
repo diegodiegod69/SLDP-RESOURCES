@@ -1,0 +1,1 @@
+leagueobjectiveresult	continentalcuptrophies	jobsecurityscore	draws	losses	season	bigsellamount	leaguetrophies	domestic_cup_result	domesticcuptrophies	wins	leagueid	bigbuyamount	leagueobjective	domestic_cup_objective	games_played	europe_cup_objective	artificialkey	teamid	bigbuyplayername	goals_for	points	bigsellplayername	tableposition	forfeits	goals_against	europe_cup_result

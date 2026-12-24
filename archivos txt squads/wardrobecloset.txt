@@ -1,0 +1,758 @@
+ismultilayered	texturevariationcount	sleevetypeid	clothingdescription	isrecolorable	rigamatetype	isavailableincustomizationmenu	isavailableinmanagercustomization	clothingid	meshid	colliderid	clothingtype
+0	1	0	Bare Top (required)	0	0	1	0	1	0	0	0
+0	1	0	Bare Bottom (Required)	0	0	1	0	2	0	0	0
+0	0	0	BlankPants	0	0	0	0	3	0	0	0
+0	6	0	BlankTops	0	0	0	0	4	0	9	1
+0	37	0	sock	0	0	1	0	11	0	0	5
+0	5	0	sock low	0	0	1	0	12	0	0	5
+0	6	0	Manager Sock	0	0	0	1	13	0	0	5
+0	1	0	Volta 24 - Knee High Sock	0	0	0	0	14	0	0	5
+0	1	0	SCU Test Sock	0	0	0	0	91	0	0	5
+0	1	0	Tattoo Medium 1 - Left Leg - Triangle Fish	0	0	0	0	349	0	0	0
+0	1	1	Mascot Juventus - Top	0	0	0	0	1000	0	9	2
+0	1	0	Mascot PSG - Top	0	0	0	0	1001	0	9	2
+0	1	0	Mascot Liverpool - Top	0	0	0	0	1002	0	9	2
+0	1	0	Mascot ManCity - Top	0	0	0	0	1003	0	9	2
+0	1	0	Mascot Dortmund - Top	0	0	0	0	1004	0	9	2
+0	1	0	Mascot Chelsea - Top	0	0	0	0	1005	0	9	2
+0	1	0	Mascot Benfica - Top	0	0	0	0	1006	0	9	2
+0	1	0	Mascot Spurs - Top	0	0	0	0	1007	0	9	2
+0	1	0	Mascot Porto - Top	0	0	0	0	1008	0	9	2
+0	1	0	Mascot LA Galaxy - Top	0	0	0	0	1009	0	9	2
+0	1	0	Mascot Ajax - Top	0	0	0	0	1010	0	9	2
+0	1	0	Mascot Bayern - Top	0	0	0	0	1011	0	9	2
+0	1	0	Mascot Atletico - Top	0	0	0	0	1012	0	9	2
+0	1	0	Mascot AS Roma - Top	0	0	0	0	1013	0	9	2
+0	1	0	Mascot Celtic - Top	0	0	0	0	1014	0	9	2
+0	1	0	Mascot Rangers  - Top	0	0	0	0	1015	0	9	2
+0	1	0	Generic Mascot Eagle - top	0	0	0	0	1016	0	9	2
+0	1	0	Generic Mascot Bee - top	0	0	0	0	1017	0	9	2
+0	1	0	Generic Mascot Rat - top	0	0	0	0	1018	0	9	2
+0	1	0	Generic Mascot Cat - top	0	0	0	0	1019	0	9	2
+0	1	0	Generic Mascot Dragon - top	0	0	0	0	1020	0	9	2
+0	1	0	Generic Mascot Goat - top	0	0	0	0	1021	0	9	2
+0	1	0	Generic Mascot Lion - top	0	0	0	0	1022	0	9	2
+0	1	0	Generic Mascot Bear - top	0	0	0	0	1023	0	9	2
+0	1	0	Generic Mascot Tiger - top	0	0	0	0	1024	0	9	2
+0	1	0	Generic Mascot Horse - top	0	0	0	0	1025	0	9	2
+0	1	0	Generic Mascot Fox - top	0	0	0	0	1026	0	9	2
+0	1	0	Generic Mascot Alien - top	0	0	0	0	1027	0	9	2
+0	1	0	Generic Mascot Parrot - top	0	0	0	0	1028	0	9	2
+0	1	0	Generic Mascot Dog - top	0	0	0	0	1029	0	9	2
+0	1	0	Mascot Sporting - Top	0	0	0	0	1031	0	9	2
+0	1	0	Mascot PSV - Top	0	0	0	0	1032	0	9	2
+0	1	0	Mascot Feyenoord - Top	0	0	0	0	1033	0	9	2
+0	1	0	Mascot Bayer 04 - Top	0	0	0	0	1034	0	9	2
+0	1	0	Mascot RB Leipzig - Top	0	0	0	0	1035	0	9	2
+0	1	0	Mascot FCUnion Berlin - Top	0	0	0	0	1036	0	9	2
+0	1	0	Mascot VfL Wolfsburg - Top	0	0	0	0	1037	0	9	2
+0	1	0	Mascot VfB Stuttgart - Top	0	0	0	0	1038	0	9	2
+0	1	0	Mascot Borussia  - Top	0	0	0	0	1039	0	9	2
+0	1	0	Mascot SC Freiburg - Top	0	0	0	0	1040	0	9	2
+0	1	0	Mascot Heidenheim - Top	0	0	0	0	1044	0	9	2
+0	1	0	FC24 - S3 Headgear Pop Art Pink	0	0	0	0	1131	0	0	0
+0	1	3	Mascot Juventus - Kit Jersey	0	0	0	0	2000	0	9	2
+0	1	1	Mascot PSG - Kit Jersey	0	0	0	0	2001	0	9	2
+0	1	0	Mascot Liverpool - Kit Jersey	0	0	0	0	2002	0	9	2
+0	1	0	Mascot ManCity - Kit Jersey	0	0	0	0	2003	0	9	2
+0	1	0	Mascot Dortmund - Kit Jersey	0	0	0	0	2004	0	9	2
+0	1	0	Mascot Chelsea - Kit Jersey	0	0	0	0	2005	0	9	2
+0	1	0	Mascot Benfica - Kit Jersey	0	0	0	0	2006	0	9	2
+0	1	0	Mascot Spurs - Kit Jersey	0	0	0	0	2007	0	9	2
+0	1	0	Mascot Porto - Kit Jersey	0	0	0	0	2008	0	9	2
+0	1	0	Mascot LA Galaxy - Kit Jersey	0	0	0	0	2009	0	9	2
+0	1	0	Mascot Ajax - Kit Jersey	0	0	0	0	2010	0	9	2
+0	1	0	Mascot Bayern - Kit Jersey	0	0	0	0	2011	0	9	2
+0	1	0	Mascot Atletico - Kit Jersey	0	0	0	0	2012	0	9	2
+0	1	0	Mascot AS Roma - Kit Jersey	0	0	0	0	2013	0	9	2
+0	1	0	Mascot Celtic - Kit Jersey	0	0	0	0	2014	0	9	2
+0	1	0	Mascot Rangers - Kit Jersey	0	0	0	0	2015	0	9	2
+0	1	0	Generic Mascot Eagle - Kit Jersey	0	0	0	0	2016	0	9	2
+0	1	0	Generic Mascot Bee - Kit Jersey	0	0	0	0	2017	0	9	2
+0	1	0	Generic Mascot Rat - Kit Jersey	0	0	0	0	2018	0	9	2
+0	1	0	Generic Mascot Cat - Kit Jersey	0	0	0	0	2019	0	9	2
+0	1	0	Generic Mascot Dragon - Kit Jersey	0	0	0	0	2020	0	9	2
+0	1	0	Generic Mascot Goat - Kit Jersey	0	0	0	0	2021	0	9	2
+0	1	0	Generic Mascot Lion - Kit Jersey	0	0	0	0	2022	0	9	2
+0	1	0	Generic Mascot Bear - Kit Jersey	0	0	0	0	2023	0	9	2
+0	1	0	Generic Mascot Tiger - Kit Jersey	0	0	0	0	2024	0	9	2
+0	1	0	Generic Mascot Horse - Kit Jersey	0	0	0	0	2025	0	9	2
+0	1	0	Generic Mascot Fox - Kit Jersey	0	0	0	0	2026	0	9	2
+0	1	0	Generic Mascot Alien - Kit Jersey	0	0	0	0	2027	0	9	2
+0	1	0	Generic Mascot Parrot - Kit Jersey	0	0	0	0	2028	0	9	2
+0	1	0	Generic Mascot Dog - Kit Jersey	0	0	0	0	2029	0	9	2
+0	1	0	Mascot Sporting - Kit Jersey	0	0	0	0	2031	0	9	2
+0	1	0	Mascot PSV - Kit Jersey	0	0	0	0	2032	0	9	2
+0	1	0	Mascot Feyenoord - Kit Jersey	0	0	0	0	2033	0	9	2
+0	1	0	Mascot Bayer 04 - Kit Jersey	0	0	0	0	2034	0	9	2
+0	1	0	Mascot RB Leipzig - Kit Jersey	0	0	0	0	2035	0	9	2
+0	1	0	Mascot FCUnion Berlin - Kit Jersey	0	0	0	0	2036	0	9	2
+0	1	0	Mascot VfL Wolfsburg - Kit Jersey	0	0	0	0	2037	0	9	2
+0	1	0	Mascot VfB Stuttgart - Kit Jersey	0	0	0	0	2038	0	9	2
+0	1	0	Mascot Borussia - Kit Jersey	0	0	0	0	2039	0	9	2
+0	1	0	Mascot SC Freiburg - Kit Jersey	0	0	0	0	2040	0	9	2
+0	1	0	Mascot Heidenheim - Kit Jersey	0	0	0	0	2044	0	9	2
+0	1	0	Mascot Juventus - Bottom	0	0	0	0	3000	0	10	4
+0	1	0	Mascot PSG - Bottom	0	0	0	0	3001	0	10	4
+0	1	0	Mascot Liverpool - Bottom	0	0	0	0	3002	0	10	4
+0	1	0	Mascot ManCity - Bottom	0	0	0	0	3003	0	10	4
+0	1	0	Mascot Dortmund - Bottom	0	0	0	0	3004	0	10	4
+0	1	0	Mascot Chelsea - Bottom	0	0	0	0	3005	0	10	4
+0	1	0	Mascot Benfica - Bottom	0	0	0	0	3006	0	10	4
+0	1	0	Mascot Spurs - Bottom	0	0	0	0	3007	0	10	4
+0	1	0	Mascot Porto - Bottom	0	0	0	0	3008	0	10	4
+0	1	0	Mascot LA Galaxy - Bottom	0	0	0	0	3009	0	10	4
+0	1	0	Mascot Ajax - Bottom	0	0	0	0	3010	0	10	4
+0	1	0	Mascot Bayern - Bottom	0	0	0	0	3011	0	10	4
+0	1	0	Mascot Atletico - Bottom	0	0	0	0	3012	0	10	4
+0	1	0	Mascot AS Roma  - Bottom	0	0	0	0	3013	0	10	4
+0	1	0	Mascot Celtic - Bottom	0	0	0	0	3014	0	10	4
+0	1	0	Mascot Rangers  - Bottom	0	0	0	0	3015	0	10	4
+0	1	0	Generic Mascot Eagle - Bottom	0	0	0	0	3016	0	10	4
+0	1	0	Generic Mascot Bee - Bottom	0	0	0	0	3017	0	10	4
+0	1	0	Generic Mascot Rat - Bottom	0	0	0	0	3018	0	10	4
+0	1	0	Generic Mascot Cat - Bottom	0	0	0	0	3019	0	10	4
+0	1	0	Generic Mascot Dragon - Bottom	0	0	0	0	3020	0	10	4
+0	1	0	Generic Mascot Goat - Bottom	0	0	0	0	3021	0	10	4
+0	1	0	Generic Mascot Lion - Bottom	0	0	0	0	3022	0	10	4
+0	1	0	Generic Mascot Bear - Bottom	0	0	0	0	3023	0	10	4
+0	1	0	Generic Mascot Tiger - Bottom	0	0	0	0	3024	0	10	4
+0	1	0	Generic Mascot Horse - Bottom	0	0	0	0	3025	0	10	4
+0	1	0	Generic Mascot Fox - Bottom	0	0	0	0	3026	0	10	4
+0	1	0	Generic Mascot Alien - Bottom	0	0	0	0	3027	0	10	4
+0	1	0	Generic Mascot Parrot - Bottom	0	0	0	0	3028	0	10	4
+0	1	0	Generic Mascot Dog - Bottom	0	0	0	0	3029	0	10	4
+0	1	0	Mascot Sporting - Bottom	0	0	0	0	3031	0	10	4
+0	1	0	Mascot PSV - Bottom	0	0	0	0	3032	0	10	4
+0	1	0	Mascot Feyenoord - Bottom	0	0	0	0	3033	0	10	4
+0	1	0	Mascot Bayer 04 - Bottom	0	0	0	0	3034	0	10	4
+0	1	0	Mascot RB Leipzig - Bottom	0	0	0	0	3035	0	10	4
+0	1	0	Mascot FCUnion Berlin - Bottom	0	0	0	0	3036	0	10	4
+0	1	0	Mascot VfL Wolfsburg - Bottom	0	0	0	0	3037	0	10	4
+0	1	0	Mascot VfB Stuttgart - Bottom	0	0	0	0	3038	0	10	4
+0	1	0	Mascot Borussia - Bottom	0	0	0	0	3039	0	10	4
+0	1	0	Mascot SC Freiburg - Bottom	0	0	0	0	3040	0	10	4
+0	1	0	Mascot Heidenheim - Bottom	0	0	0	0	3044	0	10	4
+0	1	0	Mascot Juventus - Kit Short	0	0	0	0	4000	0	10	4
+0	1	0	Mascot PSG - Kit Short	0	0	0	0	4001	0	10	4
+0	1	0	Mascot Liverpool - Kit Short	0	0	0	0	4002	0	10	4
+0	1	0	Mascot ManCity - Kit Short	0	0	0	0	4003	0	10	4
+0	1	0	Mascot Dortmund - Kit Short	0	0	0	0	4004	0	10	4
+0	1	0	Mascot Chelsea - Kit Short	0	0	0	0	4005	0	10	4
+0	1	0	Mascot Benfica - Kit Short	0	0	0	0	4006	0	10	4
+0	1	0	Mascot Spurs - Kit Short	0	0	0	0	4007	0	10	4
+0	1	0	Mascot Porto - Kit Short	0	0	0	0	4008	0	10	4
+0	1	0	Mascot LA Galaxy - Kit Short	0	0	0	0	4009	0	10	4
+0	1	0	Mascot Ajax - Kit Short	0	0	0	0	4010	0	10	4
+0	1	0	Mascot Bayern - Kit Short	0	0	0	0	4011	0	10	4
+0	1	0	Mascot Atletico - Kit Short	0	0	0	0	4012	0	10	4
+0	1	0	Mascot AS Roma - Kit Short	0	0	0	0	4013	0	10	4
+0	1	0	Mascot Atletico - Kit Short	0	0	0	0	4014	0	10	4
+0	1	0	Mascot Rangers - Kit Short	0	0	0	0	4015	0	10	4
+0	1	0	Generic Mascot Bee - Kit Short	0	0	0	0	4017	0	10	4
+0	1	0	Generic Mascot Cat - Kit Short	0	0	0	0	4019	0	10	4
+0	1	0	Generic Mascot Dragon - Kit Short	0	0	0	0	4020	0	10	4
+0	1	0	Generic Mascot Lion - Kit Short	0	0	0	0	4022	0	10	4
+0	1	0	Generic Mascot Bear - Kit Short	0	0	0	0	4023	0	10	4
+0	1	0	Generic Mascot Tiger - Kit Short	0	0	0	0	4024	0	10	4
+0	1	0	Generic Mascot Horse - Kit Short	0	0	0	0	4025	0	10	4
+0	1	0	Generic Mascot Fox - Kit Short	0	0	0	0	4026	0	10	4
+0	1	0	Generic Mascot Alien- Kit Short	0	0	0	0	4027	0	10	4
+0	1	0	Generic Mascot Parrot - Kit Short	0	0	0	0	4028	0	10	4
+0	1	0	Generic Mascot Dog - Kit Short	0	0	0	0	4029	0	10	4
+0	1	0	Mascot Sporting - Kit Short	0	0	0	0	4031	0	10	4
+0	1	0	Mascot PSV - Kit Short	0	0	0	0	4032	0	10	4
+0	1	0	Mascot Feyenoord - Kit Short	0	0	0	0	4033	0	10	4
+0	1	0	Mascot Bayer 04 - Kit Short	0	0	0	0	4034	0	10	4
+0	1	0	Mascot RB Leipzig - Kit Short	0	0	0	0	4035	0	10	4
+0	1	0	Mascot FCUnion Berlin - Kit Short	0	0	0	0	4036	0	10	4
+0	1	0	Mascot VfL Wolfsburg - Kit Short	0	0	0	0	4037	0	10	4
+0	1	0	Mascot VfB Stuttgart - Kit Short	0	0	0	0	4038	0	10	4
+0	1	0	Mascot Borussia - Kit Short	0	0	0	0	4039	0	10	4
+0	1	0	Mascot SC Freiburg - Kit Short	0	0	0	0	4040	0	10	4
+0	1	0	Mascot Heidenheim - Kit Short	0	0	0	0	4044	0	10	4
+0	37	0	Mascot PSG - Sock	0	0	1	0	5001	0	0	5
+0	37	0	Mascot ManCity - Sock	0	0	1	0	5003	0	0	5
+0	37	0	Mascot Dortmund - Sock	0	0	1	0	5004	0	0	5
+0	37	0	Mascot Benfica - Sock	0	0	1	0	5006	0	0	5
+0	37	0	Mascot Ajax - Sock	0	0	1	0	5010	0	0	5
+0	37	0	Mascot Bayern - Sock	0	0	1	0	5011	0	0	5
+0	37	0	Mascot Celtic  - Sock	0	0	1	0	5014	0	0	5
+0	37	0	Mascot Sporting - Sock	0	0	1	0	5015	0	0	5
+0	37	0	Mascot RB Leipzig - Sock	0	0	1	0	5017	0	0	5
+0	37	0	Mascot Bayer 04 - Sock	0	0	1	0	5018	0	0	5
+0	37	0	Mascot Borussia - Sock	0	0	1	0	5019	0	0	5
+0	37	0	Mascot Feyenoord - Sock	0	0	1	0	5020	0	0	5
+0	1	0	Generic Mascot Bee - Sock	0	0	0	0	5022	0	0	5
+0	1	0	Generic Mascot Rat - Sock	0	0	0	0	5023	0	0	5
+0	1	0	Generic Mascot Bear - Sock	0	0	0	0	5025	0	0	5
+0	1	0	Generic Mascot Dog - Sock	0	0	0	0	5026	0	0	5
+0	4	0	FC24 Modular GeoTop	0	0	0	0	12400	0	9	2
+0	8	0	Manager Shirt	0	0	0	1	100010	0	9	1
+0	7	0	Manager Open Shirt	0	0	0	1	100011	0	9	1
+0	1	0	Manager Rolled Up Sleeve Shirt	0	0	0	1	100012	0	0	0
+0	6	0	Manager Polo	0	0	0	1	100015	0	9	1
+0	6	0	Manager Polo w Hotspot	0	0	0	0	100016	0	9	1
+0	3	0	Manager Tshirt	0	0	0	1	100020	0	9	1
+0	3	0	Manager Tshirt - Hotspot	0	0	0	0	100021	0	0	1
+0	4	0	Manager Shirt + Sweater Combo	0	0	0	1	100025	0	9	1
+0	16	0	Marvelous Inner Top	0	0	1	0	100300	0	0	1
+0	7	0	Marvelous Inner Top	0	0	1	0	100302	0	0	1
+0	6	0	Long Sleeve Top	0	0	0	0	100303	0	9	1
+0	10	0	Marvelous Inner Top	0	0	1	0	100400	0	9	1
+0	5	0	Marvelous Inner Top	0	0	1	0	100500	0	1	1
+0	87	0	Marvelous Inner Top	0	0	1	0	100600	0	9	1
+0	3	0	Marvelous Inner Top	0	0	1	0	100602	0	9	1
+0	2	0	1st PartyPlatform Shirt	0	0	1	0	100605	0	9	1
+0	1	0	1st PartyPlatform Shirt	0	0	1	0	100606	0	9	1
+0	1	0	1st PartyPlatform Shirt	0	0	1	0	100607	0	9	1
+0	1	0	Marvelous Inner Top	0	0	0	0	100699	0	9	1
+0	7	0	Marvelous Inner Top	0	0	1	0	100700	0	9	1
+0	17	0	Marvelous Inner Top	0	0	1	0	100800	0	1	1
+0	59	0	Marvelous Inner Top	0	0	1	0	100900	0	2	2
+0	4	0	Marvelous Inner Top	0	0	1	0	100901	0	4	2
+0	11	0	Marvelous Inner Top	0	0	1	0	100902	0	2	2
+0	4	0	Marvelous Inner Top	0	0	1	0	100903	0	4	2
+0	3	0	Marvelous Inner Top	0	0	0	0	100904	0	2	2
+0	2	0	Winter Ladder Jacket	0	0	1	0	100950	0	9	2
+0	5	0	Marvelous Inner Top	0	0	1	0	101002	0	1	2
+0	9	0	Marvelous Inner Top	0	0	1	0	101100	0	0	1
+0	24	0	Marvelous Inner Top	0	0	1	0	101101	0	9	1
+0	5	0	Sweater	0	0	0	0	101102	0	9	1
+0	2	0	Jersey w long sleeve	0	0	1	0	101150	0	9	1
+0	3	0	Marvelous Inner Top	0	0	1	0	101400	0	0	1
+0	2	0	Marvelous Inner Top	0	0	1	0	101401	0	0	1
+0	3	0	Gamer Sweater	0	0	1	0	101425	0	9	2
+0	46	0	Loose TShirt	0	0	1	0	101430	0	9	1
+0	2	0	Snowboard Winter Jacket	0	0	1	0	101435	0	9	2
+0	2	0	NYC sweater	0	0	1	0	101440	0	9	2
+0	12	0	Team Jersey	0	0	1	0	101445	0	9	1
+0	1	0	Short Sleeve jersey	0	0	0	0	101446	0	9	1
+0	7	0	V Neck Jersey	0	0	0	0	101447	0	9	1
+0	6	0	V Neck Jersey 2	0	0	0	0	101448	0	9	1
+0	4	0	Jean Jacket	0	0	1	0	101450	0	9	2
+0	7	0	Leather Jacket	0	0	1	0	101455	0	9	2
+0	1	0	Jean Overall	0	0	0	0	101460	0	0	2
+0	1	0	Tshirt under Jean Overall	0	0	0	0	101465	0	0	1
+0	4	0	Fanny Pack and loose tshirt	0	0	0	0	101470	0	1	2
+0	12	0	Track Jacket	0	0	1	0	101475	0	9	2
+0	3	0	Stand Collar Rolled up Sleeve Cardigan	0	0	1	0	101480	0	3	2
+0	1	0	Casual dress Shirt	0	0	1	0	101485	0	1	2
+0	6	0	Hood down oversized hoodie	0	0	1	0	101490	0	2	2
+0	12	0	Windbreaker jacket	0	0	1	0	101495	0	4	2
+0	3	0	Marvelous Inner Top	0	0	1	0	101500	0	0	1
+0	2	0	Marvelous Inner Top	0	0	1	0	101501	0	0	1
+0	3	0	Puffer Jacket	0	0	1	0	101505	0	3	2
+0	12	0	Black Windbreaker Jacket	0	0	1	0	101510	0	4	2
+0	4	0	Sports bra	0	0	0	0	101515	0	9	1
+0	2	0	Baseball Jersey	0	0	0	0	101520	0	9	2
+0	5	0	Nylon Coaches Jacket Open	0	0	1	0	101525	0	9	2
+0	3	0	M65 Field Jacket Open	0	0	1	0	101530	0	9	2
+0	1	0	Modern Revolution Vest	0	0	1	0	101535	0	9	2
+0	5	0	Cropped Hoodie	0	0	0	0	101540	0	6	2
+0	2	0	Untucked Tshirt	0	0	0	0	101545	0	9	1
+0	2	0	Jersey Tucked In	0	0	0	0	101550	0	9	2
+0	5	0	Buttondown Shirt	0	0	0	0	101555	0	9	1
+0	1	0	Tshirt Dress	0	0	0	0	101560	0	9	2
+0	1	0	Oversized Jacket	0	0	0	0	101565	0	9	2
+0	4	0	Hood Jacket	0	0	0	0	101570	0	9	2
+0	2	0	Suit Jacket	0	0	0	0	101575	0	9	2
+0	4	0	Jersey Over Hoodie	0	0	0	0	101580	0	9	2
+0	3	0	Tucked Jersey	0	0	0	0	101585	0	9	1
+0	2	0	Loose Fit Tshirt	0	0	0	0	101590	0	9	1
+0	1	0	Loose Fit Hoodie	0	0	0	0	101600	0	9	2
+0	4	0	90's Soccer Kit LS Polo Tucked	0	0	0	0	101610	0	9	2
+0	3	0	90's Soccer Kit SS Polo Untucked	0	0	0	0	101615	0	9	2
+0	3	0	Basketball Jersey	0	0	0	0	101625	0	9	1
+0	2	0	Bib	0	0	0	0	101680	0	9	2
+0	7	0	Marvelous Inner Top	0	0	1	0	101700	0	9	1
+0	7	0	Marvelous Inner Top	0	0	1	0	101900	0	3	2
+0	19	0	Marvelous Inner Top	0	0	1	0	101901	0	3	2
+0	1	0	Baggy Shirt Outer Top	0	0	1	0	101902	0	3	2
+0	34	0	Marvelous Inner Top	0	0	1	0	102000	0	0	1
+0	8	0	Marvelous Inner Top	0	0	1	0	102002	0	0	1
+0	5	0	Marvelous Inner Top	0	0	1	0	102100	0	0	1
+0	9	0	Marvelous Inner Top	0	0	1	0	103000	0	0	1
+0	20	0	Marvelous Inner Top	0	0	1	0	104000	0	9	1
+0	4	0	Tank top - Tight neck	0	0	1	0	104001	0	9	1
+0	1	0	Marvelous Inner Top	0	0	1	0	104100	0	9	1
+1	9	1	Leather Jacket with Loose Tshirt	0	0	0	0	122000	0	9	2
+1	9	1	Winter Jacket over Raglan Tee	0	0	0	0	122005	0	2	2
+1	10	1	Long Sleeve Warmup Shirt	0	0	0	0	122010	0	9	2
+1	10	1	Unzipped Hoodie	0	0	0	0	122015	0	4	2
+1	5	1	Puffy Jacket	0	0	0	0	122020	0	4	2
+1	22	1	Hood Jacket	0	0	0	0	122025	0	6	2
+1	33	1	 Hood Down Oversized Hoodie	0	0	0	0	122030	0	5	2
+1	9	3	Loose Tshirt	0	0	0	0	122035	0	9	2
+1	16	1	Unzipped Sweater with Tee	0	0	0	0	122040	0	1	2
+1	2	1	Bomber Jacker with Sweater	0	0	0	0	122045	0	1	2
+1	8	1	Bomber Jacket with Tee	0	0	0	0	122050	0	1	2
+1	5	1	Satin Jacket with Tee	0	0	0	0	122055	0	1	2
+1	2	1	Bomber Jacket with Sport Bra	0	0	0	0	122060	0	0	2
+1	3	1	Coach Jacket with Tee	0	0	0	0	122065	0	0	2
+1	8	1	Field Jacket with Tee	0	0	0	0	122070	0	1	2
+1	2	2	Baseball Jersey with Inner Top	0	0	0	0	122075	0	9	2
+1	1	0	Player Warmup Jacket Recolorable	1	0	0	0	122080	0	1	2
+1	1	0	Player Warmup Jacket Recolorable 2	1	0	0	0	122081	0	1	2
+1	1	0	Player Warmup Jacket Recolorable 3	1	0	0	0	122082	0	1	2
+1	1	0	Player Warmup Jacket Recolorable 4	1	0	0	0	122083	0	1	2
+1	1	0	Player Warmup Jacket Recolorable 5	1	0	0	0	122084	0	1	2
+1	6	1	Casual Dress Shirt with Tee	0	0	0	0	122105	0	3	2
+1	6	1	Hood Jacket with Loose TShirt	0	0	0	0	122110	0	2	2
+1	4	1	Puffer Jacket	0	0	0	0	122115	0	1	2
+1	15	1	Jersey Over Hoodie	0	0	0	0	122120	0	6	2
+1	35	1	Loose Fit Hoodie	0	0	0	0	122125	0	4	2
+1	2	3	90's Soccer Kit SS Polo Untucked	0	0	0	0	122130	0	0	2
+1	8	4	Sleeveless Hoodie	0	0	0	0	122135	0	2	2
+1	7	1	Cropped Sweatshirt	0	0	0	0	122140	0	9	2
+1	9	1	Compression Shirt	0	0	0	0	122145	0	0	2
+1	1	1	Flannel Shirt	0	0	0	0	122150	0	0	2
+1	1	3	V-Neck T-shirt	0	0	0	0	122155	0	9	2
+1	3	3	Polo Shirt	0	0	0	0	122160	0	0	2
+1	10	1	Crew Neck Sweater	0	0	0	0	122165	0	9	2
+1	22	4	Sports Bra	0	0	0	0	122170	0	9	2
+1	4	3	Button Down Shirt	0	0	0	0	122175	0	9	2
+1	1	1	Baseball Jersey Over The Hoodie	0	0	0	0	122180	0	4	2
+1	1	2	Henley Shirt With Bandana	0	0	0	0	122185	0	3	2
+1	80	3	Loose Fit TShirt	0	0	0	0	122190	0	9	2
+1	10	4	Basketball Jersey	0	0	0	0	122195	0	9	2
+1	20	1	Black Windbreaker Jacket	0	0	0	0	122200	0	4	2
+1	9	4	Loose Tank Top Racer Back	0	0	0	0	122205	0	9	2
+1	36	1	Track Jacket	0	0	0	0	122210	0	1	2
+1	9	1	S1 Asymmetrical Rain Jacket	0	0	0	0	122215	0	1	2
+1	2	1	Cropped Hoodie	0	0	0	0	122220	0	4	2
+1	11	1	Windbreaker Jacket	0	0	0	0	122225	0	2	2
+1	4	2	S1 Cyberpunk Jean Jacket	0	0	0	0	122230	0	3	2
+1	3	1	Oversized Tee over Sweatshirt	0	0	0	0	122235	0	9	2
+1	4	1	S1 Cyberpunk Satin Jacket	0	0	0	0	122240	0	3	2
+1	2	1	Basketball Jersey Over Hoodie	0	0	0	0	122245	0	4	2
+1	9	3	Tight Fit Tshirt	0	0	0	0	122250	0	9	2
+1	1	3	Tight Fit Tshirt - Iridescent	0	0	0	0	122251	0	9	2
+1	4	1	S2 Winter Jacket with Backpack	0	0	0	0	122255	0	1	2
+1	6	1	S2 Winter Jacket with Vest	0	0	0	0	122260	0	1	2
+1	1	1	Oversized Suit Jacket with Button up shirt	0	0	0	0	122265	0	0	2
+1	1	1	Oversized Jacket with Tee	0	0	0	0	122270	0	0	2
+1	4	3	Oversized Jersey	0	0	0	0	122275	0	9	2
+1	4	1	Jean Jacket + Hoodie + Tee	0	0	0	0	122280	0	6	2
+1	7	1	Bomber Jacket + Hoodie + Tee	0	0	0	0	122285	0	6	2
+1	4	1	S3 Matador Jacket	0	0	0	0	122290	0	9	2
+1	5	1	S3 Long Layered Jacket	0	0	0	0	122295	0	0	2
+1	3	1	Satin Jacket with Tee - Jewel Variation	0	0	0	0	122300	0	1	2
+1	4	1	S4 Space Armor	0	0	0	0	122305	0	4	2
+1	9	1	Half Zip-up Long Sleeve Top	0	0	0	0	122310	0	9	2
+1	3	3	V-Neck jersey with Collar	0	0	0	0	122315	0	9	2
+1	13	3	V-neck drapping collar Jersey	0	0	0	0	122320	0	9	2
+1	5	3	V-Neck Jersey no collar logo	0	0	0	0	122325	0	9	2
+1	15	1	Crew Neck Sweatshirt	0	0	0	0	122330	0	9	2
+1	4	1	Open Training Jacket over Tee	0	0	0	0	122335	0	9	2
+1	4	1	S5 Candy Raver Tee with Backback	0	0	0	0	122340	0	9	2
+1	4	3	S7 Vacationer Top	0	0	0	0	122345	0	9	2
+1	4	1	S7 Lifeguard Top	0	0	0	0	122350	0	0	2
+1	3	1	S8 90s Baggy Long Sleeve V Neck Jersey	0	0	0	0	122355	0	0	2
+1	4	3	S8 90s Baggy Short Sleeve Polo Jersey	0	0	0	0	122360	0	9	2
+1	1	0	S9 Punk Fan Top	0	0	0	0	122365	0	1	2
+0	4	0	Overdrive Top	0	0	0	0	122370	0	1	2
+1	1	0	Cape Prototype	0	0	0	0	123001	0	9	2
+1	13	3	Oversized Tee	0	0	0	0	123005	0	0	2
+1	49	3	S2 WC Top with Cape	0	0	0	0	123010	0	1	2
+1	4	1	S1 Sims Freezer Bunny Top	0	0	0	0	123015	0	9	2
+1	4	1	S4 Cyber Ninja Top	0	0	0	0	123020	0	9	2
+1	1	0	Hero Cape Top	0	0	0	0	123025	0	1	2
+1	4	1	S6 Overdrive Top with Cape	0	0	0	0	123030	0	1	2
+1	4	1	S3 Shogun Jacket	0	0	0	0	123036	0	9	2
+1	4	3	S5 Flower Power Top - with Guitar	0	0	0	0	123040	0	9	2
+1	4	0	FC24 Modular GeoTop	0	0	0	0	124000	0	9	2
+0	1	0	FC24 Animated Shader Protoype Top	0	0	0	0	124001	0	9	2
+0	5	0	Gala Womens Wrap Dress Top	0	0	0	0	124006	0	9	2
+0	4	0	Gala Womens Formal Dress Top	0	0	0	0	124011	0	9	2
+0	5	0	Gala Womens Knitted Dress Top	0	0	0	0	124016	0	9	2
+0	4	0	Tuxedo Jacket	0	0	0	0	124021	0	9	2
+0	7	0	Waistcoat	0	0	0	0	124026	0	9	2
+0	1	0	Womens Blouse Top	0	0	0	0	124030	0	9	2
+0	1	1	S2 - Snow Person Top	0	0	0	0	124031	0	9	2
+0	2	0	S1 - Rebrand Top	0	0	0	0	124035	0	6	2
+0	2	1	S3 - Ski Puffer Top - Geo	0	0	0	0	124040	0	6	2
+0	2	0	S4 - 90s Retro Top	0	0	0	0	124045	0	6	2
+0	1	0	FC25 - Emma Hayes Winter Top	0	0	0	0	124050	0	9	2
+0	2	0	FC24 S5 - Mech Suit Top	0	0	0	0	124052	0	6	2
+0	1	0	FC25 - Emma Hayes Summer top	0	0	0	0	125000	0	9	2
+0	2	0	Flowy Suit Jacket	0	0	0	0	125005	0	0	2
+0	2	0	Trench Coat + Sweater + Shirt	0	0	0	0	125010	0	0	2
+0	4	0	Oversize Tee	0	0	0	0	126001	10010	9	2
+0	4	0	Oversize Tee	0	0	0	0	126002	10010	9	2
+0	4	0	Oversize Tee	0	0	0	0	126003	10010	9	2
+0	4	0	Oversize Tee	0	0	0	0	126004	10010	9	2
+0	4	0	LooseSweatshirtOverTee	0	0	0	0	126005	10020	9	2
+0	4	0	LooseSweatshirtOverTee	0	0	0	0	126006	10020	9	2
+0	4	0	LooseSweatshirtOverTee	0	0	0	0	126007	10020	9	2
+0	4	0	Jersey Shirt	0	0	0	0	126008	10030	9	2
+0	4	0	Jersey Shirt	0	0	0	0	126009	10030	9	2
+0	4	0	Jersey Shirt	0	0	0	0	126010	10030	9	2
+0	4	0	Jersey Shirt	0	0	0	0	126011	10030	9	2
+0	4	0	Bomber Combo	0	0	0	0	126012	10040	9	2
+0	4	0	Bomber Combo	0	0	0	0	126013	10040	9	2
+0	4	0	Bomber Combo	0	0	0	0	126014	10040	9	2
+0	4	0	Bomber Combo	0	0	0	0	126015	10040	9	2
+0	4	0	Windbreaker	0	0	0	0	126016	10050	9	2
+0	4	0	Windbreaker	0	0	0	0	126017	10050	9	2
+0	4	0	Windbreaker	0	0	0	0	126018	10050	9	2
+0	4	0	Windbreaker	0	0	0	0	126019	10050	9	2
+0	4	0	Oversize Hoodie	0	0	0	0	126020	10060	9	2
+0	4	0	Oversize Hoodie	0	0	0	0	126021	10060	9	2
+0	4	0	Oversize Hoodie	0	0	0	0	126022	10060	9	2
+0	4	0	Windbreaker Hoodie	0	0	0	0	126023	10070	9	2
+0	4	0	Windbreaker Hoodie	0	0	0	0	126024	10070	9	2
+0	4	0	Windbreaker Hoodie	0	0	0	0	126025	10070	9	2
+0	4	0	Windbreaker Hoodie	0	0	0	0	126026	10070	9	2
+0	4	0	Windbreaker Hoodie	0	0	0	0	126027	10070	9	2
+0	4	0	Open Hoodie Combo	0	0	0	0	126028	10080	9	2
+0	4	0	Open Hoodie Combo	0	0	0	0	126029	10080	9	2
+0	4	0	Open Hoodie Combo	0	0	0	0	126030	10080	9	2
+0	4	0	Open Hoodie Combo	0	0	0	0	126031	10080	9	2
+0	4	0	Open Hoodie Combo	0	0	0	0	126032	10080	9	2
+0	4	0	Open Hoodie Combo	0	0	0	0	126033	10080	9	2
+0	4	0	Open Hoodie Combo	0	0	0	0	126034	10080	9	2
+0	4	0	Classic Track	0	0	0	0	126035	10090	9	2
+0	4	0	Classic Track	0	0	0	0	126036	10090	9	2
+0	4	0	Retro Button Shirt	0	0	0	0	126037	10100	9	2
+0	4	0	Retro Tucked Jersey	0	0	0	0	126038	10110	9	2
+0	4	0	Retro Tied Shirt	0	0	0	0	126039	10120	9	2
+0	4	0	NPC_StreetVendorTop	0	0	0	0	140002	24000	9	2
+0	4	0	NPC_Gardener	0	0	0	0	140003	24001	9	2
+0	4	0	NPC_TangoDancer	0	0	0	0	140004	24002	9	2
+0	4	0	NPC_Rapper	0	0	0	0	140005	24003	9	2
+0	4	0	NPC_DJ	0	0	0	0	140006	24004	9	2
+0	1	0	Outfit Overalls Top	0	0	0	0	156001	15010	9	2
+0	1	0	Retro Jacket Outfit Top	0	0	0	0	156002	15020	9	2
+0	1	0	Retro Varsity Outfit	0	0	0	0	156003	15030	9	2
+0	1	0	Retro Grunge Outfit	0	0	0	0	156004	15040	9	2
+0	1	0	ALF Suit Outfit	0	0	0	0	156005	15050	9	2
+0	1	0	ALF Street Outfit	0	0	0	0	156006	15060	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156007	15070	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156008	15080	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156009	15090	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156010	15100	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156011	15110	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156012	15120	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156013	15130	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156014	15140	9	2
+0	1	0	Placeholder Outfit	0	0	0	0	156015	15150	9	2
+0	4	0	Default	0	0	0	0	199995	14950	9	2
+0	4	0	Default	0	0	0	0	199996	14960	9	2
+0	4	0	Default	0	0	0	0	199997	14970	9	2
+0	4	0	Default	0	0	0	0	199998	14980	9	2
+0	4	0	Default	0	0	0	0	199999	14990	9	2
+0	3	0	Manager PeaCoat	0	0	0	1	200010	0	9	2
+0	6	0	Sweater Manager	0	0	0	1	200018	0	9	2
+0	6	0	Manager Hoodie	0	0	0	1	200020	0	4	2
+0	6	0	Manager Hoodie w Hotspot	0	0	0	1	200021	0	4	2
+0	7	4	Manager Waistcoat	0	0	0	0	200025	0	9	2
+0	9	0	Manager Puffer Sleeveless Vest	0	0	0	0	200030	0	0	2
+0	5	1	Manager/Player Tuxedo	0	0	0	0	200060	0	9	2
+0	1	0	Closed Manager Jacket Hotspot	0	0	0	1	200068	0	9	2
+0	12	0	Closed Manager Jacket	0	0	0	1	200069	0	9	2
+0	12	0	Manager Jacket Open	0	0	0	1	200070	0	9	2
+0	1	0	Manager Jacket Hotspot	0	0	0	1	200071	0	0	2
+0	2	0	Manager Merged Jacket Closed	0	0	0	0	200075	0	0	2
+0	3	0	Manager Merged Jacket Clsd Opn Collar Shirt	0	0	0	0	200076	0	0	2
+0	1	0	Manager Merged Jacket Open	0	0	0	0	200080	0	0	2
+0	1	1	Zidane Top	0	0	0	0	200081	0	9	2
+0	3	0	HeavyJacket Jacket Manager	0	0	0	1	200086	0	9	2
+0	1	0	Loosesuit Jacket Manager Hotspot	0	0	0	1	200087	0	9	2
+0	7	0	TrainingKit 1 Jacket Manager	0	0	0	1	200090	0	9	2
+0	1	0	Training Jacket Manager Hotspot	0	0	0	1	200091	0	0	2
+0	3	0	Jacket Manager	0	0	0	1	200097	0	9	2
+0	1	0	Manager Jacket Hotspot	0	0	0	1	200098	0	0	2
+0	31	0	Marvelous Outer Top	0	0	1	0	200100	0	1	2
+0	14	0	Marvelous Outer Top	0	0	1	0	200105	0	1	2
+0	3	0	Marvelous Outer Top	0	0	1	0	200106	0	1	2
+0	4	0	Marvelous Outer Top	0	0	1	0	200109	0	1	2
+0	3	0	Sports Style Track Jacket	0	0	0	0	200110	0	9	2
+0	8	0	Marvelous Outer Top	0	0	1	0	200400	0	3	2
+0	9	0	Marvelous Outer Top	0	0	1	0	200403	0	3	2
+0	2	0	1st PartyPlatform Jacket	0	0	1	0	200405	0	9	2
+0	1	0	Jacket - Sony Exclusive	0	0	1	0	200406	0	3	2
+0	1	0	Jacket - Origin Exclusive	0	0	1	0	200407	0	3	2
+0	1	0	Marvelous Outer Top	0	0	0	0	200499	0	9	2
+0	3	0	Marvelous Outer Top	0	0	1	0	200701	0	3	2
+0	1	0	Open Cardigan	0	0	1	0	200801	0	4	2
+0	2	0	Marvelous Outer Top	0	0	1	0	201100	0	3	2
+0	1	0	OuterLayer top1	0	0	0	0	201101	0	9	2
+0	1	0	Outer Vest	0	0	0	0	201102	0	9	2
+0	6	0	Marvelous Outer Top	0	0	1	0	201200	0	1	2
+0	3	0	Winter Vest	0	0	1	0	201400	0	9	2
+0	5	0	Scarf over Shirt	0	0	1	0	201500	0	9	2
+0	1	0	Ugly Holiday Sweater	0	0	1	0	201600	0	9	2
+0	1	0	SCU Test Top	0	0	0	0	240001	0	9	1
+0	3	0	SLC - Top	0	0	0	0	250001	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250002	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250003	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250004	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250005	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250007	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250008	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250009	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250010	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250011	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250012	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250013	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250014	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250015	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250016	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250017	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250018	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250019	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250020	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250021	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250022	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250023	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250024	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250025	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250026	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250027	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250028	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250029	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250032	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250033	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250034	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250035	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250036	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250037	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250038	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250039	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250040	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250041	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250042	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250043	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250044	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250045	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250047	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250048	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250049	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250050	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250051	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250052	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250053	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250054	0	9	2
+0	3	0	SLC - Top	0	0	0	0	250055	0	9	2
+0	1	0	SLC - Groundkeeper cold jacket	0	0	0	0	250056	0	9	2
+0	1	0	SLC - Generic Vip 1 Sweater	0	0	0	0	250057	0	9	2
+0	2	0	SLC - Generic Vip 2, 4 Polo Shirt	0	0	0	0	250058	0	9	2
+0	1	0	SLC - Generic Vip 3 Open Jacket	0	0	0	0	250059	0	9	2
+0	1	0	SLC - Generic Vip 5 Track Top	0	0	0	0	250061	0	9	2
+0	1	0	SLC - Generic Vip 6 Long Sleeve	0	0	0	0	250062	0	9	2
+0	1	0	SLC - Generic Vip 7 Long Sleeve Shirt	0	0	0	0	250063	0	9	2
+0	1	0	SLC - Generic Vip 8 Hoodie	0	0	0	0	250064	0	9	2
+0	1	0	SLC - Generic Vip 9 Sweater	0	0	0	0	250065	0	9	2
+0	1	0	SLC - Generic Vip 10 Short Sleeve Shirt	0	0	0	0	250066	0	9	2
+0	52	0	Marvelous Bottom	0	0	1	0	300800	0	10	3
+0	12	0	Marvelous Bottom	0	0	1	0	300801	0	10	3
+0	4	0	Compression Bottoms	0	0	1	0	300804	0	10	3
+0	12	0	Legacy Manager Bottom	0	0	0	1	400070	0	10	4
+0	4	0	Manager Kahki	0	0	0	1	400071	0	0	4
+0	3	0	Manager TrackPants Hotspot Black	0	0	0	1	400073	0	10	4
+0	7	0	Legacy Manager TrackPants	0	0	0	1	400074	0	10	4
+0	6	0	FC24 - Manager Shorts	0	0	0	1	400075	0	10	4
+0	1	0	Career Mode Sport Trousers	0	0	0	1	400077	0	10	4
+0	3	0	Manager Merged Suit Trousers	0	0	0	0	400080	0	10	4
+0	9	0	Marvelous Bottom	0	0	1	0	400100	0	10	4
+0	9	0	Marvelous Bottom	0	0	1	0	400200	0	10	4
+0	15	0	Marvelous Bottom	0	0	1	0	400203	0	10	4
+0	4	0	Marvelous Bottom	0	0	1	0	400300	0	10	4
+0	1	0	Marvelous Bottom	0	0	1	0	400301	0	10	4
+0	33	0	Marvelous Bottom	0	0	1	0	400400	0	10	4
+0	90	0	Marvelous Bottom	0	0	1	0	400500	0	10	4
+0	2	0	1st PartyPlatform Pants	0	0	1	0	400505	0	10	4
+0	2	0	1st PartyPlatform Pants	0	0	1	0	400506	0	10	4
+0	3	0	1st PartyPlatform Pants	0	0	1	0	400507	0	10	4
+0	32	0	Marvelous Bottom	0	0	1	0	400600	0	10	4
+0	7	0	Marvelous Bottom	0	0	1	0	400601	0	10	4
+0	8	0	Marvelous Bottom	0	0	1	0	400602	0	10	4
+0	44	0	Sporty Shorts	0	0	1	0	400603	0	0	4
+0	1	0	1st party pants	0	0	1	0	400605	0	10	4
+0	20	0	Marvelous Bottom	0	0	1	0	400700	0	10	4
+0	22	0	Marvelous Bottom	0	0	1	0	400900	0	10	4
+0	3	0	Marvelous Bottom	0	0	1	0	401000	0	10	4
+0	3	0	Twist Panel Pants	0	0	0	0	401200	0	10	4
+0	1	0	Marvelous Bottom	0	0	0	0	401299	0	10	4
+0	2	0	Marvelous Bottom	0	0	1	0	401300	0	10	4
+0	7	0	Marvelous Bottom	0	0	1	0	401500	0	10	4
+0	6	0	Tapered Pants	0	0	1	0	401520	0	10	4
+0	9	0	Jeans	0	0	1	0	401525	0	10	4
+0	1	0	Jean Overall	0	0	0	0	401530	0	10	4
+0	1	0	Tennis Skirt	0	0	0	0	401535	0	10	4
+0	4	0	Rolled up loose denim	0	0	1	0	401540	0	10	4
+0	5	0	3/4 Cargo Pants	0	0	1	0	401545	0	10	4
+0	5	0	Cargo Pants (Tapered)	0	0	1	0	401550	0	10	4
+0	2	0	Basketball shorts	0	0	0	0	401555	0	10	4
+0	4	0	Sweat Pants	0	0	0	0	401560	0	10	4
+0	1	0	Denim Shorts Knee	0	0	0	0	401565	0	10	4
+0	2	0	Denim Shorts High Thigh	0	0	0	0	401570	0	10	4
+0	1	0	Skinny Jeans	0	0	0	0	401575	0	10	4
+0	2	0	Suit Trousers	0	0	0	0	401585	0	10	4
+0	9	0	90's Soccer Kit Shorts	0	0	0	0	401590	0	10	4
+1	6	0	Sport Shorts with Compression Shorts	0	0	0	0	422000	0	10	4
+1	5	0	Kit Shorts with Compression Pants	0	0	0	0	422005	0	10	4
+1	11	0	Hip Hop Pants	0	0	0	0	422010	0	10	4
+1	39	0	Sweatpants	0	0	0	0	422015	0	10	4
+1	2	0	Board Shorts	0	0	0	0	422020	0	10	4
+1	14	0	Cargo Pants	0	0	0	0	422025	0	10	4
+1	16	0	Track Pants	0	0	0	0	422030	0	10	4
+1	2	0	Denim Shorts High Thigh	0	0	0	0	422035	0	10	4
+1	1	0	Denim Shorts Knee	0	0	0	0	422040	0	10	4
+1	1	0	Suit Trousers	0	0	0	0	422045	0	10	4
+1	25	0	Compression Pants	0	0	0	0	422050	0	10	4
+1	39	0	Sporty Pants	0	0	0	0	422055	0	10	4
+1	26	0	90's Soccer Kit Shorts	0	0	0	0	422060	0	10	4
+1	2	0	Compression Short Pants	0	0	0	0	422065	0	10	4
+1	2	0	Compression Pants Half Thigh	0	0	0	0	422070	0	10	4
+1	6	0	Tight Jeans	0	0	0	0	422075	0	10	4
+1	1	0	Player Warmup Pants Recolorable	1	0	0	0	422080	0	10	4
+1	7	0	Rolled up loose denim	0	0	0	0	422105	0	10	4
+1	4	0	Compression Pants with Shorts	0	0	0	0	422110	0	10	4
+1	1	0	Half Thigh Compression Pants with Shorts	0	0	0	0	422115	0	10	4
+1	13	0	Marvelous Sweatpants	0	0	0	0	422120	0	10	4
+1	48	0	Training Pants	0	0	0	0	422125	0	10	4
+1	4	0	Sport Shorts with Compression Pants	0	0	0	0	422130	0	10	4
+1	11	0	Sport Shorts	0	0	0	0	422135	0	10	4
+1	1	0	3/4 Cargo Pants	0	0	0	0	422140	0	10	4
+1	3	0	Kit Shorts	0	0	0	0	422145	0	10	4
+1	1	0	Wide Leg Pants	0	0	0	0	422150	0	10	4
+1	11	0	Basketball Short with Strings	0	0	0	0	422155	0	10	4
+1	4	0	S4 Space Pants	0	0	0	0	422160	0	10	4
+1	1	0	S4 Space Pants - Iridescent	0	0	0	0	422161	0	10	4
+1	4	0	S5 Wide Jeans with suspenders	0	0	0	0	422165	0	10	4
+0	9	0	Classic Loose Track Pants	0	0	0	0	422170	0	10	4
+1	1	0	S9 Punk Fan Oversized Pants	0	0	0	0	422175	0	10	4
+0	4	0	S6 Overdrive Bottom	0	0	0	0	422180	0	10	4
+0	49	0	S2 World Cup Bottoms	0	0	0	0	423005	0	10	4
+0	4	0	S1 Sims Freezer Bunny Bottom	0	0	0	0	423010	0	10	4
+1	4	0	S4 Cyber Ninja Bottom	0	0	0	0	423015	0	10	4
+1	4	0	S3 Shogun Trousers	0	0	0	0	423021	0	10	4
+0	4	0	S5 Flower Power Bottom	0	0	0	0	423025	0	10	4
+0	4	0	S6 Overdrive Bottom	0	0	0	0	423030	0	10	4
+0	4	0	FC24 Modular Geo Bottom	0	0	0	0	424000	0	10	4
+0	1	0	FC24 Animated Shader Prototype Bottom	0	0	0	0	424001	0	10	4
+0	5	0	Gala Womens Wrap Dress Bottom	0	0	0	0	424006	0	10	4
+0	4	0	Gala Womens Formal Dress Bottom	0	0	0	0	424011	0	10	4
+0	5	0	Gala Womens Knitted Dress Bottom	0	0	0	0	424016	0	10	4
+0	2	0	S3 - Ski Puffer Bottom	0	0	0	0	424020	0	10	4
+0	1	0	S2 - Snow Person Bottom	0	0	0	0	424031	0	10	4
+0	2	0	S1 - Shorts High Socks Combo	0	0	0	0	424035	0	10	4
+0	2	0	S4 - 90s Retro Bottom	0	0	0	0	424040	0	10	4
+0	2	0	FC24 S5 - Mech Suit Bottom	0	0	0	0	424042	0	10	4
+0	1	0	FREE TO USE	0	0	0	0	424045	0	10	4
+0	1	0	FC25 - Emma Hayes bottom	0	0	0	0	425000	0	10	4
+0	2	0	Flowy Suit Trousers	0	0	0	0	425005	0	10	4
+0	4	0	Ankle Pants	0	0	0	0	426001	40010	10	4
+0	4	0	Ankle Pants	0	0	0	0	426002	40010	10	4
+0	4	0	Ankle Pants	0	0	0	0	426003	40010	10	4
+0	4	0	Carpenter Pants	0	0	0	0	426004	40020	10	4
+0	4	0	Wide Fit Pants	0	0	0	0	426005	40030	10	4
+0	4	0	Classic Jogger	0	0	0	0	426006	40040	10	4
+0	4	0	Classic Jogger	0	0	0	0	426007	40040	10	4
+0	4	0	Classic Jogger	0	0	0	0	426008	40040	10	4
+0	4	0	Classic Jogger	0	0	0	0	426009	40040	10	4
+0	4	0	Baggy Rolled Up Pants	0	0	0	0	426010	40050	10	4
+0	4	0	Baggy Rolled Up Pants	0	0	0	0	426011	40050	10	4
+0	4	0	Baggy Rolled Up Pants	0	0	0	0	426012	40050	10	4
+0	4	0	Baggy Rolled Up Pants	0	0	0	0	426013	40050	10	4
+0	4	0	Baggy Rolled Up Pants	0	0	0	0	426014	40050	10	4
+0	4	0	Baggy Rolled Up Pants	0	0	0	0	426015	40050	10	4
+0	4	0	Baggy Rolled Up Pants	0	0	0	0	426016	40050	10	4
+0	4	0	Baggy Rolled Up Pants	0	0	0	0	426017	40050	10	4
+0	4	0	Tech Joggers	0	0	0	0	426018	40060	10	4
+0	4	0	Tech Joggers	0	0	0	0	426019	40060	10	4
+0	4	0	Tech Joggers	0	0	0	0	426020	40060	10	4
+0	4	0	Baggy Joggers	0	0	0	0	426021	40070	10	4
+0	4	0	Baggy Joggers	0	0	0	0	426022	40070	10	4
+0	4	0	Baggy Joggers	0	0	0	0	426023	40070	10	4
+0	4	0	Baggy Joggers	0	0	0	0	426024	40070	10	4
+0	4	0	Baggy Joggers	0	0	0	0	426025	40070	10	4
+0	4	0	Slim Fit Jeans	0	0	0	0	426026	40080	10	4
+0	4	0	Slim Fit Jeans	0	0	0	0	426027	40080	10	4
+0	4	0	Slim Fit Jeans	0	0	0	0	426028	40080	10	4
+0	4	0	Slim Fit Jeans	0	0	0	0	426029	40080	10	4
+0	4	0	Skinny Cargo Jeans	0	0	0	0	426031	40090	10	4
+0	4	0	Skinny Cargo Jeans	0	0	0	0	426032	40090	10	4
+0	4	0	Baggy Shorts	0	0	0	0	426033	40100	10	4
+0	4	0	Baggy Shorts	0	0	0	0	426034	40100	10	4
+0	4	0	Jean Shorts	0	0	0	0	426035	40110	10	4
+0	4	0	Retro Baggy Jeans	0	0	0	0	426036	40130	10	4
+0	4	0	Retro Long Shorts	0	0	0	0	426037	40140	10	4
+0	4	0	Retro Shorts	0	0	0	0	426038	40150	10	4
+0	1	0	SCU Test Bottom	0	0	0	0	440001	0	10	4
+0	1	0	NPC_StreetVendor	0	0	0	0	440002	40080	10	4
+0	1	0	NPC_Gardener	0	0	0	0	440003	40100	10	4
+0	1	0	NPC_TangoDancer	0	0	0	0	440004	54000	10	4
+0	1	0	NPC_Rapper	0	0	0	0	440005	54001	10	4
+0	1	0	NPC_DJ	0	0	0	0	440006	54002	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450001	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450002	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450003	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450004	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450005	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450006	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450007	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450008	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450009	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450010	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450011	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450012	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450013	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450014	0	10	4
+0	3	0	SLC - Groundkeeper cold pants	0	0	0	0	450015	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450016	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450017	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450018	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450019	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450020	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450021	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450022	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450023	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450024	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450025	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450026	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450027	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450028	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450029	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450030	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450031	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450032	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450033	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450034	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450035	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450036	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450037	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450038	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450039	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450040	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450041	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450042	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450043	0	10	4
+0	3	0	SLC - Bottom	0	0	0	0	450044	0	10	4
+0	3	0	SLC - Generic Vip 1, 3, 7, 9, 10 Suit Pants	0	0	0	0	450045	0	10	4
+0	1	0	SLC - Generic Vip 2, 8 Jeans	0	0	0	0	450046	0	10	4
+0	1	0	SLC - Generic Vip 4 Khaki pants	0	0	0	0	450047	0	10	4
+0	1	0	SLC - Generic Vip 5 Jeans	0	0	0	0	450048	0	10	4
+0	1	0	SLC - Generic Vip 6 Cargo Pants	0	0	0	0	450049	0	10	4
+0	1	0	Outfit Overalls Bottom	0	0	0	0	456001	45010	10	4
+0	1	0	Retro Jacket Outfit Pants	0	0	0	0	456002	45020	10	4
+0	1	0	Retro Varsity Outfit	0	0	0	0	456003	45030	10	4
+0	1	0	Retro Grunge Outfit	0	0	0	0	456004	45040	10	4
+0	1	0	ALF Suit Outfit	0	0	0	0	456005	45050	10	4
+0	1	0	ALF Street Outfit	0	0	0	0	456006	45060	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456007	45070	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456008	45080	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456009	45090	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456010	45100	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456011	45110	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456012	45120	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456013	45130	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456014	45140	10	4
+0	1	0	Placeholder Outfit	0	0	0	0	456015	45150	10	4
+0	4	0	Default	0	0	0	0	499995	44950	10	4
+0	4	0	Default	0	0	0	0	499996	44960	10	4
+0	4	0	Default	0	0	0	0	499997	44970	10	4
+0	4	0	Default	0	0	0	0	499998	44980	10	4
+0	4	0	Default	0	0	0	0	499999	44990	10	4

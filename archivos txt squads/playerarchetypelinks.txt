@@ -1,0 +1,1 @@
+sigplaystyle3	specid	sigplaystyle2	sigplaystyle1	archetypeid	playerid	archetypelevel	background

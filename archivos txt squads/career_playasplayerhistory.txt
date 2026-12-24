@@ -1,0 +1,1 @@
+goals	saves	continentalcuptrophies	totaltackles	totalreds	draws	season	tacklesontarget	leaguetrophies	totalshots	loses	playasplayerhistoryid	domesticcuptrophies	wins	totalpasses	leagueid	motm	appearances	overall	wage	value	assists	matchratings	cleansheets	position	goalsconceded	fouls	teamid	saveattemps	totalyellows	shotsontarget	clublevel	tableposition	userid	passesontarget

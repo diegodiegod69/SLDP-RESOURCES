@@ -1,0 +1,2 @@
+transferwindowend1	transferwindowstart1	transferwindowend2	setupdate	dateid	enddate	currdate	startdate	transferwindowstart2	objectivecheckdate
+831	701	131	20080101	0	20080101	20080101	20080101	101	20080101

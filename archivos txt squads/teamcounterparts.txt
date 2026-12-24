@@ -1,0 +1,56 @@
+maleteamname	maleteamid	femaleteamname	femaleteamid
+Arsenal	1	Arsenal	116009
+Aston Villa	2	Aston Villa	116015
+Chelsea	5	Chelsea	116010
+Everton	7	Everton	116016
+Liverpool	9	Liverpool	116343
+Manchester City	10	Manchester City	116017
+Manchester United	11	Manchester United	116012
+Tottenham Hotspur	18	Tottenham Hotspur	116011
+West Ham United	19	West Ham United	116014
+Bayern München	21	Bayern München	115995
+SC Freiburg	25	SC Freiburg	116002
+Hamburger SV	28	Hamburger SV	132533
+1. FC Köln	31	1. FC Köln	116003
+Bayer 04 Leverkusen	32	Bayer 04 Leverkusen	115996
+Werder Bremen	38	Werder Bremen	116004
+Juventus	45	Juventus	116280
+Roma	52	Roma	116282
+RC Lens	64	RC Lens	132588
+Olympique Lyonnais	66	OL Lyonnes	116033
+Montpellier HSC	70	Montpellier HSC	116037
+FC Nantes	71	FC Nantes	116417
+Paris Saint-Germain	73	Paris Saint-Germain	116034
+RC Strasbourg	76	RC Strasbourg	131724
+Leicester City	95	Leicester City	116020
+1. FC Nürnberg	171	1. FC Nürnberg	131386
+VfL Wolfsburg	175	VfL Wolfsburg	115998
+Olympique de Marseille	219	Olympique de Marseille	132370
+Benfica	234	Benfica	131358
+Atlético de Madrid	240	Atlético de Madrid	116327
+FC Barcelona	241	FC Barcelona	116325
+RC Deportivo	242	RC Deportivo	131720
+Real Madrid	243	Real Madrid	116326
+Ajax	245	Ajax	131359
+Slavia Praha	266	Slavia Praha	131360
+Athletic Club de Bilbao	448	Athletic Club de Bilbao	116328
+RCD Espanyol	452	RCD Espanyol	131733
+Real Sociedad	457	Real Sociedad	116336
+SD Eibar	467	SD Eibar	116331
+Sevilla FC	481	Sevilla FC	116337
+Houston Dynamo	698	Houston Dash	116306
+FC Zürich	894	FC Zürich	131361
+Le Havre AC	1738	Le Havre AC	116416
+Brighton & Hove Albion	1808	Brighton & Hove Albion	116013
+AS Saint-Étienne	1819	AS Saint-Étienne	116044
+Eintracht Frankfurt	1824	Eintracht Frankfurt	115997
+1. FC Union Berlin	1831	1. FC Union Berlin	132589
+Levante UD	1853	Levante UD	116333
+TSG 1899 Hoffenheim	10029	TSG 1899 Hoffenheim	115999
+Granada CF	110832	Granada CF	131391
+Real Salt Lake	111065	Utah Royals	131478
+Portland Timbers	111140	Portland Thorns FC	116302
+Seattle Sounders	111144	Seattle Reign FC	116300
+Paris FC	111817	Paris FC	116035
+RB Leipzig	112172	RB Leipzig	116021
+Orlando City SC	112606	Orlando Pride	116307

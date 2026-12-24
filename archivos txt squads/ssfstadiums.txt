@@ -1,0 +1,14 @@
+stadiumid	iswalleditable	defaultwallvalue	name	availablesquads
+1001	0	1	Tokyo	80
+1003	1	1	Parking Lot	80
+1005	1	1	New York	80
+1010	1	1	Amsterdam	80
+1013	1	1	London	80
+1015	1	1	Miami	80
+1017	1	1	Lagos	80
+1018	1	1	Paris	80
+1021	0	1	Mexico City	80
+1023	1	0	Paris Streets	80
+1035	0	1	Sao Paulo	80
+1075	1	0	Venice	80
+1098	0	1	Cape Town	80

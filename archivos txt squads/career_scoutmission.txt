@@ -1,0 +1,1 @@
+preferredrole3	preferredposition3	preferredrole2	durationid	preferredposition2	returningdate	preferredposition1	preferredrole1	nationality	missioncost	scoutid	preferredposition4

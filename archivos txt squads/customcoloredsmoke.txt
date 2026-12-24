@@ -1,0 +1,4 @@
+customsmokecolor1g	teamid	customsmokecolor1b	customsmokecolor1r
+14	28	25	0
+26	111140	6	0
+154	112996	174	154

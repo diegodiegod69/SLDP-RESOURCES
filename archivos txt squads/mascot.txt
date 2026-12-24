@@ -1,0 +1,29 @@
+mascotid	height	teamidwomens	jerseynumber	gender	teamid	index	kittype	jerseynamevisible	jerseyname	outfitid	kityear
+0	181	116280	97	0	45	0	0	1	Jay	1000	0
+1	181	116034	70	0	73	0	0	1	Germain	1001	0
+2	181	116343	12	0	9	0	0	1	Mighty Red	1002	0
+3	181	-1	0	0	10	0	0	1	Moonchester	1003	0
+4	181	116017	1	1	-1	0	1	1	Moonbeam	1004	0
+5	181	-1	9	0	22	0	0	1	Emma	1005	0
+6	181	-1	0	0	5	0	0	1	Stamford	1006	0
+7	181	116010	0	1	-1	0	0	1	Bridget	1007	0
+8	181	131358	12	0	234	0	0	1	Victoria	1008	0
+9	181	-1	-1	0	18	0	0	1	Chirpy	1009	0
+10	181	116011	-1	1	-1	0	0	1	Lily	1010	0
+11	181	-1	10	0	236	0	0	1	Drago	1011	0
+12	181	-1	87	1	236	1	0	1	Viena	1012	0
+13	181	131359	-1	0	245	0	0	1	Lucky	1014	0
+14	181	-1	12	0	21	0	0	1	Berni	1015	0
+15	181	-1	-1	0	240	0	0	1	Indy	1016	0
+16	181	-1	-1	0	52	0	0	1	Romolo	1017	0
+17	181	-1	-1	0	78	0	0	1	Hoopy	1018	0
+18	181	-1	23	0	86	0	0	1	Broxi	1019	0
+19	181	-1	-1	0	237	0	0	1	Jubas	1035	0
+20	181	-1	99	0	247	0	0	1	Phoxy	1036	0
+21	181	-1	4	0	32	0	0	1	Brian	1038	0
+22	181	-1	9	0	112172	0	0	1	Bulli	1039	0
+23	181	-1	-1	0	1831	0	0	1	Ritter Keule	1040	0
+24	181	-1	97	0	175	0	0	1	Wölfi	1041	0
+25	181	-1	92	0	36	0	0	1	Fritzle	1042	0
+26	181	-1	-1	0	246	0	0	1	Coentje	1037	0
+29	181	116282	-1	0	-1	0	0	1	Romolo	1017	0

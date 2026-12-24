@@ -1,0 +1,1 @@
+playerperks_playerid	perk_0	perk_1	playerperks_artificialkey	perk_2

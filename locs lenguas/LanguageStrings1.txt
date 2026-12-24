@@ -19624,7 +19624,7 @@ DEMO_IB_COMMENTARY_122_LINE_1	Verás que hay un enlace rojo debajo de tus defens
 KIN_Sub1	PRIMERO	-1320838027
 WinAFreeKick	Consigue un libre directo	-1320802815
 TXT_DRILL_INFO_BUTTONS_9	Mover / Regatear - #C00F21\nParar el balón - #C00F15\nRegate lento - #C01F17 + #C00F15 + #C01F21	-1320784123
-CityName_544_FullChar	Comunidad Floral de Navarra	-1320783481
+CityName_544_FullChar	Comunidad Foral de Navarra	-1320783481
 StarDiffWin_Event10	Sin tonterías	-1320779099
 TEAMMANAGER_CONSULATION	Team Manager - Consulation	-1320744075
 TXT_CM_PLAYER_AWARDS_4	Premio Bota de Oro	-1320708930
@@ -20679,7 +20679,7 @@ PROCLUBS_NO_PLAYERS_MEMBER_LIST	Hay, al menos, una o más personas ocultas.\n\nA
 Activity_Contextuals_Watch_Name	Colabora con una lujosa marca de relojes. 	-1275247360
 FUT_SQUADBATTLE_TOP100_TAB	Mejores 200	-1275215536
 Penalty_abbr1	P	-1275194038
-CityName_275_FullChar	León de los Aldama	-1275161289
+CityName_275_FullChar	Avilés	-1275161289
 VANITY_ITEM_5_162_0_NAME	Pintura de cara de Argentina	-1275101135
 CREDITS_SENIORSOFTWAREENGINEEROPERATIONALDATAANDINSIGHTS	Senior Software Engineer, Operational Data and Insights	-1274968258
 CM_Chat_RetiringRequest_Answer_Long_1_MgrF	Ha sido todo un honor tenerte aquí, por lo que darte la oportunidad de despedirte es lo mínimo que puedo hacer para recompensar todo lo que has hecho por este club. Seguro que la afición estará encantada de verte jugar una última vez.	-1274888948

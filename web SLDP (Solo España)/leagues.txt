@@ -1,0 +1,8 @@
+leaguetype	level	countryid	iscompetitionscarfenabled	isbannerenabled	leagueid	iscompetitionpoleflagenabled	iscompetitioncrowdcardsenabled	leaguename	leaguetimeslice	iswomencompetition	iswithintransferwindow	isinternationalleague
+0	1	45	0	1	53	1	1	Spain Primera División (1)	6	0	0	0
+0	2	45	0	1	54	1	1	Spain Segunda División (2)	6	0	0	0
+0	1	45	2	2	2222	2	2	Spain Liga F Femenina (1)	3	1	0	0
+0	3	45	1	1	2256	1	1	1º rfef	6	0	0	0
+0	4	45	2	2	2261	2	2	2º rfef	6	0	0	0
+0	5	45	2	2	2264	2	2	3 Federacion	6	0	0	0
+0	5	45	2	2	2257	2	2	Resto de España	6	0	0	0

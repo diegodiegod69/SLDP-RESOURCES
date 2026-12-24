@@ -1,0 +1,281 @@
+{
+  "AssetName": "content/character/kit/kit_7500/cz_nike_7_7606/home_0_0/hotspots_7606_0_0",
+  "HotspotFormatVersion": 1,
+  "Hotspots": [
+    {
+      "Name": "team",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.5388,
+        "Y": 0.5783,
+        "Z": 0.5906,
+        "W": 0.6302
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "numberback",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.5803,
+        "Y": 0.3621,
+        "Z": 0.4197,
+        "W": 0.2161
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "numberfront",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.4709,
+        "Y": 0.6426,
+        "Z": 0.5291,
+        "W": 0.6953
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "name",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.5671,
+        "Y": 0.4207,
+        "Z": 0.4329,
+        "W": 0.384
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "namearccenter",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.5,
+        "Y": 0.2664,
+        "Z": 0.5,
+        "W": 0.2664
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "namearctangent",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.5,
+        "Y": 0.4207,
+        "Z": 0.5,
+        "W": 0.4207
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "armband",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.365,
+        "Y": 0.953,
+        "Z": 0.635,
+        "W": 0.998
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "brand",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0.41696,
+        "Y": 0.575841,
+        "Z": 0.467259,
+        "W": 0.624495
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "weave_tiles",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 120,
+        "Y": 76.219055,
+        "Z": 20,
+        "W": 116.77953
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "effectParams",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 1,
+        "W": 1
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "decalEffectParams",
+      "Group": "jersey",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 0
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "team",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0.3393,
+        "Y": 0.8234,
+        "Z": 0.3911,
+        "W": 0.9271
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "number",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0.5879,
+        "Y": 0.7305,
+        "Z": 0.6563,
+        "W": 0.8555
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "brand",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0.59625,
+        "Y": 0.857441,
+        "Z": 0.644241,
+        "W": 0.940959
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "weave_tiles",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 78,
+        "Y": 116,
+        "Z": 56.626507,
+        "W": 60
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "effectParams",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 1,
+        "W": 1
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "decalEffectParams",
+      "Group": "shorts",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 0
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "brand",
+      "Group": "socks",
+      "Bounds": {
+        "X": 0.249796,
+        "Y": 0.629794,
+        "Z": 0.302605,
+        "W": 0.838074
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "weave_tiles",
+      "Group": "socks",
+      "Bounds": {
+        "X": 20,
+        "Y": 16.2041,
+        "Z": 12.003,
+        "W": 80.3499
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "effectParams",
+      "Group": "socks",
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Z": 1,
+        "W": 1
+      },
+      "Rotation": 0
+    },
+    {
+      "Name": "LeftSleeveLong",
+      "Group": "competition",
+      "Bounds": {
+        "X": 0.6743164,
+        "Y": 0.42871094,
+        "Z": 0.7426758,
+        "W": 0.5498047
+      },
+      "Rotation": 90
+    },
+    {
+      "Name": "LeftSleeveShort",
+      "Group": "competition",
+      "Bounds": {
+        "X": 0.6743164,
+        "Y": 0.10595703,
+        "Z": 0.7426758,
+        "W": 0.22705078
+      },
+      "Rotation": 90
+    },
+    {
+      "Name": "RightSleeveLong",
+      "Group": "competition",
+      "Bounds": {
+        "X": 0.25732422,
+        "Y": 0.42871094,
+        "Z": 0.3256836,
+        "W": 0.5498047
+      },
+      "Rotation": -90
+    },
+    {
+      "Name": "RightSleeveShort",
+      "Group": "competition",
+      "Bounds": {
+        "X": 0.25732422,
+        "Y": 0.10595703,
+        "Z": 0.3256836,
+        "W": 0.22705078
+      },
+      "Rotation": -90
+    },
+    {
+      "Name": "Center",
+      "Group": "competition",
+      "Bounds": {
+        "X": 0.47192383,
+        "Y": 0.58374023,
+        "Z": 0.5280762,
+        "W": 0.6398926
+      },
+      "Rotation": 0
+    }
+  ]
+}

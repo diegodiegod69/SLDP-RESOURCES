@@ -1,0 +1,122 @@
+.video {
+    display: block;
+    box-sizing: border-box;
+    border-radius: 20px;
+    border: 2px solid #6874e1;
+    width: min(100%, 1200px);
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: 60px auto 10px;
+}
+
+.Principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #ffe0e0;
+    background: #0b0d21 url("../fondos/PATRON5.png") repeat;
+    border-radius: 10px;
+    border: 2px solid #6874e1;
+    padding: clamp(15px, 3vw, 40px) 20px;
+    margin: clamp(10px, 5vw, 80px);
+    gap: 30px;
+}
+
+#Logo1,
+#Logo2,
+#Logo3 {
+    width: clamp(90px, 22vw, 300px);
+    /* encoge con la pantalla */
+    height: auto;
+    justify-self: center;
+    margin: clamp(10px, 3vw, 40px);
+}
+
+.text1,
+.text2,
+.text3 {
+    margin: clamp(0px, 3vw, 40px);
+    min-width: 0;
+}
+
+.Principal h1 {
+    font-size: clamp(1.2rem, 4vw, 3rem);
+}
+
+.Principal p {
+    font-size: clamp(0.8rem, 1.8vw, 1.6rem);
+    line-height: 1.8;
+}
+
+#logoSLDP {
+    display: block;
+    width: min(30%, 450px);
+    margin: 10px auto;
+}
+
+.bloque {
+    display: grid;
+    grid-template-areas: "dere izq";
+    align-items: center;
+}
+
+.text1 {
+    grid-area: dere;
+}
+
+#Logo1 {
+    grid-area: izq;
+}
+
+.text2 {
+    grid-area: izq;
+}
+
+#Logo2 {
+    grid-area: dere;
+}
+
+.text3 {
+    grid-area: dere;
+}
+
+#Logo3 {
+    grid-area: izq;
+}
+
+@media screen and (max-width: 44rem) {
+
+    /*705px*/
+    .bloque {
+        display: grid;
+        grid-template-areas: "dere" "izq";
+        align-items: center;
+    }
+
+    .text1 {
+        grid-area: dere;
+    }
+
+    #Logo1 {
+        grid-area: izq;
+    }
+
+    .text2 {
+        grid-area: dere;
+    }
+
+    #Logo2 {
+        grid-area: izq;
+    }
+
+    .text3 {
+        grid-area: dere;
+    }
+
+    #Logo3 {
+        grid-area: izq;
+    }
+
+
+}

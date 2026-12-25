@@ -1,0 +1,214 @@
+.Portada-Cont {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1300px;
+    margin: 100px auto;
+}
+
+.FotoPort {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    filter: brightness(0.5);
+}
+
+.MarcoPort {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120%;
+    height: 120%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    object-fit: fill;
+}
+
+.Descargar {
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: min(50%, 400px);
+    aspect-ratio: 90 / 22;
+    font-size: clamp(0.9rem, 2.5vw, 2.1rem);
+    color: #ffe0e0;
+    text-decoration: none;
+    background-color: #0b0d21;
+    border: 1px solid #ffe0e0;
+    border-radius: 20px;
+}
+
+.Descargar:hover {
+    background-color: #c90000;
+}
+
+.Lema {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    color: #ffe0e0;
+    background: #0b0d21 url("../fondos/PATRON5.png") repeat;
+    border-radius: 10px;
+    border: 2px solid #6874e1;
+    padding-top: 5px;
+    margin: 50px 70px;
+}
+
+#bandera1,
+#bandera2 {
+    width: 100%;
+    min-width: 0;
+    height: clamp(50px, 8vw, 150px);
+    grid-row: 1;
+}
+
+#bandera1 {
+    grid-column: 1;
+    transform: scaleX(-1);
+}
+
+#triskel {
+    grid-column: 2;
+    grid-row: 1;
+    width: clamp(50px, 7vw, 120px);
+}
+
+#bandera2 {
+    grid-column: 3;
+}
+
+.Lema p {
+    grid-column: 1 / 4;
+    grid-row: 2;
+    justify-self: stretch;
+    text-align: center;
+    font-size: clamp(1rem, 2.5vw, 13rem);
+    letter-spacing: 0.08em;
+}
+
+.TituloGal {
+    font-size: clamp(0.9rem, 1.7vw, 10rem);
+    color: #ffe0e0;
+    background: #0b0d21 url("../fondos/PATRON5.png") repeat;
+    border-radius: 10px;
+    border: 2px solid #6874e1;
+    padding: 20px;
+    margin: 20px;
+}
+
+.TituloGal a {
+    color: #ffe0e0;
+}
+
+.TituloGal a:hover {
+    color: #c90000;
+}
+
+/* =====================================================
+   Tarjetas
+===================================================== */
+.Galeriatarjeta {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    justify-content: center;
+    align-items: stretch;
+    align-content: center;
+    padding: 20px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.tarjeta {
+    height: fit-content;
+    text-align: center;
+    background-color: #0b0d21;
+    background-image: url("../fondos/FondoTarjeta.webp");
+    background-repeat: round;
+    border-radius: 10px;
+    border: 2px solid #6874e1;
+    padding: clamp(20px, 3vw, 40px);
+    aspect-ratio: 16 / 14;
+    color: #ffe0e0;
+    overflow: hidden;
+}
+
+.tarjeta a {
+    color: #ffe0e0;
+}
+
+.tarjeta h2 {
+    padding-top: 30px;
+    font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+}
+
+.tarjeta p {
+    font-size: clamp(1.3rem, 1.7vw, 1.60rem);
+}
+
+.tarjeta a:hover {
+    color: #ff6161;
+}
+
+/* =====================================================
+   Imagenes Tarjeta
+===================================================== */
+
+.contenedor-imagen {
+    position: relative;
+    max-width: 100%;
+    max-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Itutorial {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    aspect-ratio: 16 / 11;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.MarcoImg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120%;
+    height: 120%;
+    transform: translate(-50%, -50%);
+    /*Mantener la forma al ampliar*/
+    object-fit: fill;
+    z-index: 10;
+}
+
+/* 480px - Móvil grande */
+@media screen and (min-width: 30rem) {
+    .Galeriatarjeta {
+        max-width: 470px;
+    }
+}
+
+/* 646px - Tablet */
+@media screen and (min-width: 40rem) {
+    .Galeriatarjeta {
+        max-width: none;
+        grid-template-columns: repeat(2, minmax(100px, 1fr));
+    }
+}
+
+/* 1024px - Ordenador */
+@media screen and (min-width: 64rem) {
+    .Galeriatarjeta {
+        grid-template-columns: repeat(3, minmax(100px, 1fr));
+    }
+}

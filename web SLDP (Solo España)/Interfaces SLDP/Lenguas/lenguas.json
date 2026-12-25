@@ -1,0 +1,42 @@
+[
+  {
+    "codigo": "LCAS",
+    "nombre": "Castellano",
+    "bandera": "Lenguas/FCas.png"
+  },
+  {
+    "codigo": "LGAL",
+    "nombre": "Galego",
+    "bandera": "Lenguas/FGal.png"
+  },
+  {
+    "codigo": "LCAT",
+    "nombre": "Català",
+    "bandera": "Lenguas/FCat.png"
+  },
+  {
+    "codigo": "LVAL",
+    "nombre": "Valencià",
+    "bandera": "Lenguas/FVal.png"
+  },
+  {
+    "codigo": "LAST",
+    "nombre": "Asturianu",
+    "bandera": "Lenguas/FAst.png"
+  },
+  {
+    "codigo": "LLEO",
+    "nombre": "Lleonesas",
+    "bandera": "Lenguas/FLeo.png"
+  },
+  {
+    "codigo": "LEUS",
+    "nombre": "Euskara",
+    "bandera": "Lenguas/FEus.png"
+  },
+  {
+    "codigo": "LING",
+    "nombre": "English",
+    "bandera": "Lenguas/FIng.png"
+  }
+]

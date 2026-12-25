@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="tituloPagDescargas">Descargar SLDP</title>
+    <link rel="stylesheet" href="css/CabyPie.css">
+    <link rel="stylesheet" href="css/General.css">
+
+
+</head>
+<nav class="botones-head">
+
+    <div class="desplegable">
+        <a id="BDOB">
+            <span data-i18n="bd">Bases de datos</span>
+            <img class="BDLBH" alt="Simbolo BD" src="ornamentos/NormalBD.png">
+        </a>
+        <div class="SubBD">
+            <a id="Jugadores" href="BaseDatosPlantillaBase.html?tipo=Jugadores"
+                data-value="PlantillasBD/BDJugadores.html" data-value-tipo="Jugadores"
+                data-i18n="jugadores">Jugadores</a>
+            <a id="Equipos" href="BaseDatosPlantillaBase.html?tipo=Equipos" data-value="PlantillasBD/BDEquipos.html"
+                data-value-tipo="Equipos" data-i18n="equipos">Equipos</a>
+            <a id="CCAA" href="BaseDatosPlantillaBase.html?tipo=CCAA" data-value="PlantillasBD/BDComunidades.html"
+                data-value-tipo="CCAA" data-i18n="CCAA">Regiones</a>
+            <a id="Ligas" href="BaseDatosPlantillaBase.html?tipo=Ligas" data-value="PlantillasBD/BDLigas.html"
+                data-value-tipo="Ligas" data-i18n="Ligas">Ligas</a>
+        </div>
+    </div>
+
+    <a href="Descargas.html" id="DescargarBH" class="active" data-i18n="descargar">Descargar</a>
+    <a id="LogoCab" href="Menu-Inicial.html"><img class="LogoBH" alt="Logo SLDP" src="ornamentos/SLDP 2.png"></a>
+    <a href="Herramientas.html" id="HerramientasBH" data-i18n="herramientasMod">Herramientas Modding</a>
+    <a href="tutoriales.html" id="TutorialesBH" data-i18n="tutoriales">Tutoriales</a>
+</nav>
+
+<header>
+    <div class="botones-head2">
+        <a href="https://discord.gg/AH6QGByrUG" id="Discord"><img alt="Boton Discord" src="botones/Discord.webp"></a>
+        <a href="https://x.com/Seamus_IX2" id="Twitter"><img alt="Boton Twiiter" src="botones/Twitter.webp"></a>
+        <a href="https://github.com/diegodiegod69/SLDP-RESOURCES/tree/main" id="Recursos"><img alt="Boton Recursos"
+                src="botones/Recursos.webp"></a>
+        <a href="SobreNosotros.html" id="Nosotros"><img alt="Boton Nosotros" src="botones/Nosotros.webp"></a>
+    </div>
+
+</header>
+
+<body>
+    <div class="BanderaIdioma">
+        <a id="BanderaActual" href="#" aria-label="Cambiar idioma">
+            <img class="Bandera" alt="LCAS" src="Lenguas/FCas.png">
+        </a>
+        <div class="SelecBan"></div>
+    </div>
+    <iframe class="video" src="https://youtube.com/embed/KqoQ8MS1ohA" title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+
+    <main class="Principal">
+
+        <h2 data-i18n="TitDesc">IMPORTANTE</h2>
+        <p data-i18n="TextDesc">Para el correcto funcionamiento del mod es importante verse el video de instalación
+            completo sin saltarse ninguna parte del proceso.</p>
+        <p><span data-i18n="TextDesc2">Las herramientas necesarias para el modding las encontrarás al pulsar este
+                enlace:</span>
+            <a href="Herramientas.html" class="AquiEnlace" data-i18n="AquiEnlace">Aquí</a>
+        </p>
+        <p data-i18n="TextDesc3">Tales herramientas deben encontrarse SIEMPRE en su versión más reciente.</p>
+        <p data-i18n="TextDesc4">Una vez descargados y aplicados los mods, para que aparezcan los equipos en modo
+            carrera debe moverse el siguiente archivo, que se encontrará dentro del Zip del mod:</p>
+        <p>LE_CM_SUPPORTED_LEAGUES_AND_TEAMS.csv</p>
+        <p data-i18n="TextDesc5">A la siguiente ruta, que se crea al iniciar por primera vez el juego con los mods:</p>
+        <p>C:\FC 26 Live Editor\mods\legacy\data</p>
+
+        <label class="check">
+            <input type="checkbox" id="acepto" name="acepto">
+            <span data-i18n="CheckDesc">¿Leíste todo? ¿Sí? Entonces pulsa acá para activar la descarga</span>
+        </label>
+
+        <a id="btnDescarga" class="Descargar deshabilitado" aria-disabled="true"
+            href="https://mega.nz/file/XCojTaJL#aJfp_E7DupkiUep1L6DDrE7qanZPTlQaRvz6u1nuHBM"
+            data-i18n="descargar">Descargar</a>
+        <p data-i18n="TextDesc6">La descarga se habilita automáticamente en:</p>
+        <p id="contador">00:20</p>
+    </main>
+</body>
+<footer>
+    <div class="Otros-mods">
+        <h3 data-i18n="otrosMods">Otros Mods</h3>
+        <a href="Menu-Inicial.html"><img class="LogoSLDP" alt="Logo SLDP" src="botones/SLDP2.png"></a>
+        <a href="https://discord.gg/nu9NWW6uvn"><img class="LogoLTA" alt="Logo LTA" src="botones/LTA.png"></a>
+        <a href="https://discord.gg/hDJ4Vu9tr4"><img class="LogoSEP" alt="Logo SEP" src="botones/SEP.png"></a>
+    </div>
+    <div class="Explorar">
+        <h3 data-i18n="explorar">Explorar</h3>
+        <div class="SubBlocks">
+            <div class="Block1">
+                <a href="Descargas.html" id="DescargaMod" data-i18n="descargaMod">Descarga Mod</a>
+                <a href="Herramientas.html" id="Herramientas" data-i18n="herramientas">Herramientas</a>
+                <a href="tutoriales.html" id="Tutoriales" data-i18n="tutoriales">Tutoriales</a>
+                <a href="https://github.com/diegodiegod69/SLDP-RESOURCES/tree/main" id="RecursosMod"
+                    data-i18n="recursosMod">Recursos Mod</a>
+                <a href="SobreNosotros.html" id="SobreNosotros" data-i18n="sobreNosotros">Sobre Nosotros</a>
+            </div>
+            <div class="Block2">
+                <div class="SubBlocks2">
+                    <div>
+                        <p id="Basededatos" data-i18n="baseDatos">Base de Datos</p>
+                        <div class="subBlock1">
+                            <a id="Jugadores" href="BaseDatosPlantillaBase.html"
+                                data-value="PlantillasBD/BDJugadores.html" data-i18n="jugadores">Jugadores</a>
+                            <a id="Equipos" href="BaseDatosPlantillaBase.html" data-value="PlantillasBD/BDGeneral.html"
+                                data-value-tipo="Equipos" data-i18n="equipos">Equipos</a>
+
+                        </div>
+                    </div>
+                    <div>
+                        <p id="RedesSociales" data-i18n="redes">Redes Sociales</p>
+                        <div class="subBlock2">
+                            <a href="https://x.com/Seamus_IX2" id="TwitterF">Twitter</a>
+                            <a href="https://discord.gg/AH6QGByrUG" id="DiscordF">Discord</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="Creditos">
+
+        <div class="SubBlocks2">
+            <h3 data-i18n="creditos">Creditos</h3>
+            <div class="SubBlocks">
+                <div class="Block3">
+                    <a href="https://x.com/Seamus_IX2" id="Seamvs">Seamvs</a>
+                    <a href="#" id="Jlastur">Jlastur</a>
+                    <a href="https://x.com/Jonariofrio02" id="Jonariofrio">Jonariofrio</a>
+                    <a href="https://x.com/ThePat_6" id="Pat6">Pat6</a>
+                    <a href="#" id="RobertoLuengo">RobertoLuengo</a>
+                    <a href="#" id="AM">AM</a>
+                </div>
+                <div class="Block4">
+                    <a href="https://x.com/Gxldejavimerida" id="GxlDeMerida">Gxldejavimerida</a>
+                    <a href="#" id="Miguelillo">Miguelillo</a>
+                    <a href="#" id="DamianMalaga">DamianMalaga</a>
+                    <a href="#" id="MateoKom">MateoKom</a>
+                    <a href="https://x.com/kevinponte1941" id="Kevin">Kevin</a>
+                </div>
+            </div>
+
+        </div>
+</footer>
+<script src="navegacionBD.js"></script>
+
+<script src="script.js"></script>
+
+
+</html>

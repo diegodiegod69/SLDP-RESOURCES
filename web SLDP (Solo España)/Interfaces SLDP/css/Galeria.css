@@ -1,0 +1,167 @@
+    /* =====================================================
+   FUENTES
+===================================================== */
+
+    @import url('https://fonts.googleapis.com/css2?family=Idiqlat:wght@200;300;400&display=swap');
+
+    .idiqlat-extralight {
+        font-family: "Idiqlat", serif;
+        font-weight: 200;
+        font-style: normal;
+    }
+
+    .idiqlat-light {
+        font-family: "Idiqlat", serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    .idiqlat-regular {
+        font-family: "Idiqlat", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    /* =====================================================
+   General
+===================================================== */
+
+    * {
+        margin: 0;
+        padding: 0;
+        font-family: "Idiqlat", serif;
+        box-sizing: border-box;
+    }
+
+
+
+    body {
+        display: grid;
+        justify-content: center;
+        color: #ffe0e0;
+        background-image: url("../fondos/Fondo.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .TituloGal {
+    font-size: clamp(0.9rem, 1.7vw, 10rem);
+        color: #ffe0e0;
+        background: #0b0d21 url("../fondos/PATRON5.png") repeat;
+        border-radius: 10px;
+        border: 2px solid #6874e1;
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .TituloGal a {
+        color: #ffe0e0;
+    }
+
+    .TituloGal a:hover {
+        color: #c90000;
+    }
+
+    /* =====================================================
+   Tarjetas
+===================================================== */
+    .Galeriatarjeta {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        justify-content: center;
+        align-items: stretch;
+        align-content: center;
+        padding: 20px;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    .tarjeta {
+        height: fit-content;
+        text-align: center;
+        background-color: #0b0d21;
+        background-image: url("../fondos/FondoTarjeta.webp");
+        background-repeat: round;
+        border-radius: 10px;
+        border: 2px solid #6874e1;
+        padding: clamp(20px, 3vw, 40px);
+        aspect-ratio: 16 / 19;
+        color: #ffe0e0;
+        overflow: auto;
+    }
+
+    .tarjeta a {
+        color: #ffe0e0;
+    }
+
+    .tarjeta h2 {
+        padding-top: 30px;
+        font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+    }
+
+    .tarjeta p {
+        font-size: clamp(1.3rem, 1.7vw, 1.60rem);
+    }
+
+    .tarjeta a:hover {
+        color: #ff6161;
+    }
+
+    /* =====================================================
+   Imagenes Tarjeta
+===================================================== */
+
+    .contenedor-imagen {
+        position: relative;
+        max-width: 100%;
+        max-height: 500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .Itutorial {
+        display: block;
+        width: 100%;
+        border-radius: 10px;
+        aspect-ratio: 16 / 11;
+        max-height: 500px;
+        object-fit: cover;
+    }
+
+    .MarcoImg {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 120%;
+        height: 120%;
+        transform: translate(-50%, -50%);
+        /*Mantener la forma al ampliar*/
+        object-fit: fill;
+        z-index: 10;
+    }
+
+
+
+    /* 480px - Móvil grande */
+    @media screen and (min-width: 30rem) {
+        .Galeriatarjeta {
+            max-width: 470px;
+        }
+    }
+
+    /* 646px - Tablet */
+    @media screen and (min-width: 40rem) {
+        .Galeriatarjeta {
+            max-width: none;
+            grid-template-columns: repeat(2, minmax(100px, 1fr));
+        }
+    }
+
+    /* 1024px - Ordenador */
+    @media screen and (min-width: 64rem) {
+        .Galeriatarjeta {
+            grid-template-columns: repeat(3, minmax(100px, 1fr));
+        }
+    }
